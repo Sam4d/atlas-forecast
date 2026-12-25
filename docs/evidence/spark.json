@@ -1,0 +1,17 @@
+{
+  "bytes_scanned": null,
+  "engine": "spark",
+  "first_s": 3.8435069030019804,
+  "groups": 199572,
+  "jvm_peak_kib": 723624,
+  "median_s": 1.1194523619997199,
+  "pickups": 2952580,
+  "python_peak_kib": 288120,
+  "snapshot": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510-4ac9abe6515a921eb680b7cb61688505a7dd1092be2ffb6f67a1e58362026262",
+  "version": "4.1.1",
+  "warm_s": [
+    1.396508202997211,
+    1.1194523619997199,
+    1.02771420299905
+  ]
+}
