@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+artifacts/
+data/*
+!data/manifest.json
+*.parquet
+.env*
+*.pem
+
+# Local work log and development tools
+/PROGRESS.md
+.ruff_cache/
+.sparkStaging/
+spark-warehouse/
