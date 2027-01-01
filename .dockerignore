@@ -1,0 +1,10 @@
+**
+!requirements-platform.txt
+!monitoring
+!monitoring/exporter.py
+!requirements.txt
+!src/atlas/*.py
+!src/atlas/jobs/*.py
+!sql/counts.sql
+!data/manifest.json
+!src/atlas/console.html

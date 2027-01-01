@@ -1,0 +1,20 @@
+name: Atlas verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: make setup verify
+      - run: make platform dev lint api-test
+      - run: make stream-up
+      - run: ./atlas stream drill --fixture --events 996
+      - run: make cdc
+      - if: always()
+        run: test ! -f artifacts/local.env || make stream-down

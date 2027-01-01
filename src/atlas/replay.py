@@ -10,10 +10,15 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from atlas.batch import digest, publish
+from atlas.config import settings
 from atlas.jobs.lake import connect, prepare, relation
 
-SIZE = 100000
-QUEUE = Path("streaming/queue.sql").read_text()
+SIZE = settings.replay_size
+QUEUE = (
+    Path("streaming/queue.sql")
+    .read_text()
+    .format(month=settings.month, lateness=settings.lateness_s)
+)
 
 
 def consume(work, crash=False):

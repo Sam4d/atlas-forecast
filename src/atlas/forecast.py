@@ -9,10 +9,12 @@ from tempfile import TemporaryDirectory
 import numpy as np
 
 from atlas.batch import NY, SEED, digest, publish
+from atlas.config import settings
 from atlas.jobs.lake import connect, prepare, relation
 
-START = int(datetime(2024, 1, 1, tzinfo=NY).timestamp())
-DAY, WEEK, N, Z = 96, 672, 31 * 96, 263
+first, end_month = settings.bounds(NY)
+START = int(first.timestamp())
+DAY, WEEK, N, Z = 96, 672, (int(end_month.timestamp()) - START) // 900, 263
 COLUMNS = [
     "zone",
     "weekday",
@@ -59,8 +61,9 @@ def features(data, origins, horizon):
     zones = y.shape[1]
     x = np.empty((len(origins), zones, len(COLUMNS)), dtype=np.float32)
     x[:, :, 0] = np.arange(1, zones + 1)
-    x[:, :, 1] = (origins // DAY % 7)[:, None]  # Jan 1 2024 was a Monday
-    x[:, :, 2] = (origins % DAY)[:, None]
+    local = [datetime.fromtimestamp(START + int(i) * 900, NY) for i in origins]
+    x[:, :, 1] = np.array([d.weekday() for d in local])[:, None]
+    x[:, :, 2] = np.array([d.hour * 4 + d.minute // 15 for d in local])[:, None]
     x[:, :, 3:7] = lags[origins]
     x[:, :, 7] = totals(y, origins - DAY, horizon)
     x[:, :, 8] = totals(y, origins - WEEK, horizon)
@@ -80,7 +83,7 @@ def scores(actual, pred):
 def load_grid(root):
     with connect() as db:
         rows = db.execute(f"""SELECT pickup_s,available_s,zone_id FROM {relation(root)}
-            WHERE pickup_month='2024-01'""").fetchnumpy()
+            WHERE pickup_month='{settings.month}'""").fetchnumpy()
     data = grid(rows["pickup_s"], rows["available_s"], rows["zone_id"])
     # Perturb unseen records, including delayed trips picked up before the cutoff.
     cutoff = 21 * DAY
@@ -131,7 +134,7 @@ def train(root, out):
                 {
                     "objective": "poisson",
                     "verbosity": -1,
-                    "num_threads": 2,
+                    "num_threads": settings.workers,
                     "learning_rate": 0.1,
                     "num_leaves": 31,
                     "seed": SEED,
@@ -143,7 +146,7 @@ def train(root, out):
             )
             model.save_model(str(out / f"model_{h * 15}_{start}.txt"))
             tx = features(data, test, h)
-            pred = model.predict(tx, num_threads=2).reshape(-1, Z)
+            pred = model.predict(tx, num_threads=settings.workers).reshape(-1, Z)
             actual = totals(y, test, h)
             naive = tx[:, 8].reshape(-1, Z)
             folds.append((actual, naive, pred))

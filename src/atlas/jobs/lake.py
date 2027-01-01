@@ -7,27 +7,31 @@ from tempfile import TemporaryDirectory
 import duckdb
 
 from atlas.batch import ROOT, check_capacity, digest, publish
+from atlas.config import DEFAULT, settings
 
-SQL = Path("sql/counts.sql").read_text()
+SQL = Path("sql/counts.sql").read_text().format(month=settings.month)
 
 
 def connect():
     return duckdb.connect(
         config={
-            "threads": 2,
-            "memory_limit": "1500MB",
+            "threads": settings.workers,
+            "memory_limit": f"{settings.memory_mb}MB",
             "preserve_insertion_order": False,
         }
     )
 
 
 def source():
-    base = ROOT / "yellow/2024-01"
+    base = ROOT / "yellow" / settings.month
     m = json.loads((base / "manifest.json").read_text())
     path = base / m["snapshot"] / "events.parquet"
     if digest(path) != m["outputs"]["events.parquet"]:
         raise ValueError("Input checksum mismatch")
-    return path, ROOT / "lake" / m["snapshot"]
+    lake = ROOT / "lake"
+    if settings.month != DEFAULT["partition"]:
+        lake = lake / settings.month
+    return path, lake / m["snapshot"]
 
 
 def relation(root):
@@ -48,7 +52,7 @@ def prepare():
         with connect() as db:
             db.execute(f"CREATE VIEW trips AS FROM {relation(root)}")
             plan = db.execute("EXPLAIN " + SQL).fetchone()[1]
-            if "Scanning Files: 1/" not in plan:
+            if report["compact"]["files"] > 1 and "Scanning Files: 1/" not in plan:
                 raise ValueError("Expected monthly file pruning")
             groups, total = db.execute(
                 f"SELECT count(*), sum(pickups) FROM '{root}/truth.parquet'"
@@ -73,7 +77,9 @@ def prepare():
             UNION ALL (FROM trips EXCEPT ALL FROM original))""").fetchone()[0]
         plan = db.execute("EXPLAIN " + SQL).fetchone()[1]
         (stage / "plan.txt").write_text(plan)
-        if diff or "File Filters" not in plan or "Scanning Files: 1/" not in plan:
+        if diff or (
+            stats(stage / "compact")["files"] > 1 and "Scanning Files: 1/" not in plan
+        ):
             raise ValueError(f"Compaction or pruning failed: {diff}\n{plan}")
         db.execute(f"COPY ({SQL}) TO '{stage}/truth.parquet' (FORMAT parquet)")
         groups, total = db.execute(

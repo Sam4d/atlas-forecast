@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas · Operations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#162639;font:15px system-ui,sans-serif}
+header{background:#10263b;color:white}header section,main{max-width:1180px;margin:auto;padding:22px 30px}
+header section,form,nav,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header b{font-size:24px;letter-spacing:3px}header span{color:#abbdce}form{margin-left:auto}
+input,button,select{padding:9px 12px;border-radius:6px;font:inherit;border:1px solid #cbd6df;background:white;color:inherit}
+input{color:#162639;max-width:190px}button{cursor:pointer}form button{background:#98ebcd;color:#122b37;font-weight:650;border-color:transparent}
+h1{font-size:32px;letter-spacing:-1px;margin:12px 0}h2{font-size:17px;margin:0 0 16px}
+nav{border-bottom:1px solid #ced8e1;gap:20px;margin-bottom:21px}nav button{font-size:14px;background:none;border:0;border-radius:0;padding:15px 0;border-bottom:3px solid transparent;color:#52677b}
+nav button.active{border-color:#008266;color:#00604e;font-weight:700}
+article,.stat{background:white;border:1px solid #dfe5eb;padding:22px;border-radius:10px;overflow:auto;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.stat strong{display:block;font-size:28px;letter-spacing:-1px;margin-top:8px;color:#18395a}
+small,label,.stat{color:#52677b}small{display:block;line-height:1.6}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #e5ebf0;padding:12px 14px 12px 0}th{text-transform:uppercase;letter-spacing:.8px;font-size:11px;color:#53697e}
+pre{line-height:1.5}#message{color:#9d351f;margin:10px 0}svg{width:100%;height:auto}.line{margin-bottom:15px}a{color:#00725f}
+@media(max-width:700px){main,header section{padding:15px}form{margin:0}nav{gap:12px}nav button{padding:8px 0}.grid{gap:6px}.stat{padding:12px}.stat strong{font-size:21px}}
+</style>
+<header><section><b>ATLAS</b><span>Operations console</span>
+<form id="login"><input id="secret" type="password" aria-label="API token" placeholder="API token" autocomplete="off" required><button>Connect</button></form></section></header>
+<main>
+<div class="line"><h1>Pickup intelligence</h1><select id="month" aria-label="Source month" hidden></select></div>
+<nav id="tabs"></nav><div id="message" role="status"></div>
+<div id="content"><article><h2>Connect to the local API</h2>Enter the bearer token configured for this server. The token stays in memory until you reload this page.</article></div>
+<small>NYC TLC · Arrival times are simulated. All amounts use the signed fare field. <a href="/docs">API documentation</a></small>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+let token='',view='Overview',serial=0
+const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const num=v=>v==null?'—':Number(v).toLocaleString('en-US',{maximumFractionDigits:2})
+const pct=v=>v==null?'—':num(100*v)+'%'
+const box=(title,body)=>'<article><h2>'+esc(title)+'</h2>'+body+'</article>'
+const grid=items=>'<div class="grid">'+items.map(([k,v])=>'<div class="stat">'+esc(k)+'<strong>'+esc(v)+'</strong></div>').join('')+'</div>'
+function table(cols,rows){
+ if(!rows.length)return '<small>No published records for this selection.</small>'
+ return '<table><thead><tr>'+cols.map(c=>'<th>'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+}
+async function get(path){
+ const url=new URL('/v1/'+path,location.origin)
+ if($('month').value)url.searchParams.set('month',$('month').value)
+ const r=await fetch(url,{headers:{Authorization:'Bearer '+token},cache:'no-store'})
+ if(!r.ok)throw Error(r.status===401?'Check the API token.':path+' unavailable (HTTP '+r.status+').')
+ return r.json()
+}
+function chart(rows){
+ if(!rows.length)return '<small>No forecasts available.</small>'
+ let max=Math.max(1,...rows.flatMap(r=>[r.model,r.weekly]))
+ const line=(key,color)=>'<polyline fill="none" stroke="'+color+'" stroke-width="2" points="'+rows.map((r,i)=>[35+946*i/Math.max(1,rows.length-1),194-170*r[key]/max].join(',')).join(' ')+'"/>'
+ return '<svg viewBox="0 0 1000 219" role="img" aria-label="Forecast pickup counts by issue time">'+[0,.5,1].map(v=>'<path d="M35 '+(194-170*v)+'h946" stroke="#dfe5eb"/><text x="0" y="'+(198-170*v)+'" font-size="12">'+num(max*v)+'</text>').join('')+line('weekly','#8799ae')+line('model','#008463')+'</svg><small><b style="color:#008463">LightGBM</b> · Weekly baseline in grey · '+new Date(rows[0].origin_s*1000).toISOString()+' to '+new Date(rows.at(-1).origin_s*1000).toISOString()+'</small>'
+}
+async function show(){
+ const id=++serial
+ $('message').textContent='Loading…'
+ for(const b of $('tabs').children)b.classList.toggle('active',b.textContent===view)
+ let html=''
+ try{
+ if(view==='Overview'){
+  const [q,b]=await Promise.all([get('datasets/yellow/quality'),get('benchmarks')])
+  html=grid([['Source rows',num(q.source_count)],['Accepted',num(q.accepted)],['Quarantined',num(q.quarantined)],['Acceptance',pct(q.accepted/q.source_count)]])
+  html+=box('Engine comparison',table(['Engine','Version','Pickups','Windows','First query','Warm median'],b.map(x=>[x.engine,x.version,num(x.pickups),num(x.groups),num(x.first_s*1000)+' ms',num(x.median_s*1000)+' ms'])))
+  html+=box('Quality checks',table(['Rule','Violations'],Object.entries(q.validation?.violations||{}).map(([k,v])=>[k.replaceAll('_',' '),num(v)])))
+ }else if(view==='Forecasting'){
+  const results=await get('forecasts/performance')
+  html=box('Backtest error',table(['Horizon','Weekly WAPE','LightGBM WAPE','LightGBM MAE'],results.flatMap(x=>Object.entries(x.metrics).map(([h,m])=>[h+' min',pct(m.seasonal.wape),pct(m.lightgbm.wape),num(m.lightgbm.mae)]))))
+  html+=box('First 96 forecast origins','<div class="line"><label>Zone <input id="zone" type="number" min="1" max="263" value="42"></label><select id="horizon" aria-label="Horizon"><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select><button id="plot">Update</button></div><div id="graph"></div>')
+ }else if(view==='Recovery'){
+  const incidents=await get('incidents')
+  html=box('Kafka drills · all months',table(['Run','Crash point','Events','Redeliveries','Late','Differences','Recovery'],incidents.map(r=>[r.run.slice(0,10),r.crash,num(r.events),num(r.duplicates),num(r.late),num(r.different_rows),num(r.recovery_s)+' s'])))
+  const recovery=await get('reconciliation')
+  html+=box('Selected month · file replay',table(['Processed','Repaired','Differences','Unchanged forecasts'],[[num(recovery.processed),num(recovery.late),num(recovery.different_rows),recovery.unchanged_forecast_files]]))
+ }else{
+  const names=await get('datasets')
+  html=box('Registered datasets','<select id="dataset" aria-label="Dataset">'+names.map(n=>'<option>'+esc(n)+'</option>').join('')+'</select><div id="fields"></div>')
+ }
+ if(id!==serial)return
+ $('content').innerHTML=html
+ $('message').textContent=''
+ if(view==='Forecasting'){
+  $('plot').onclick=async()=>{const graph=$('graph');try{graph.innerHTML=chart(await get('zones/'+Number($('zone').value)+'/forecast?limit=96&horizon='+$('horizon').value))}catch(e){graph.textContent=e.message}}
+  $('plot').click()
+ }
+ if(view==='Datasets'){
+  $('dataset').onchange=async()=>{const fields=$('fields');try{const data=await get('datasets/'+$('dataset').value);fields.innerHTML=table(['Column','Type'],data.schema)+'<pre>'+esc(JSON.stringify({input:data.input_hash,snapshot:data.snapshot,outputs:data.outputs},null,2))+'</pre>'}catch(e){fields.textContent=e.message}}
+  $('dataset').onchange()
+ }
+ }catch(e){if(id===serial){$('content').replaceChildren();$('message').textContent=e.message}}
+}
+$('login').onsubmit=async e=>{
+ e.preventDefault();token=$('secret').value;$('secret').value=''
+ try{
+ const months=await get('months')
+ $('month').innerHTML=months.map(m=>'<option>'+esc(m)+'</option>').join('')
+ $('month').hidden=!months.length
+ $('tabs').replaceChildren()
+ for(const label of ['Overview','Datasets','Forecasting','Recovery']){
+ const button=document.createElement('button');button.textContent=label;button.onclick=()=>{view=label;show()};$('tabs').append(button)
+ }
+ if(!months.length)view='Datasets'
+ await show()
+ }catch(err){$('message').textContent=err.message}
+}
+$('month').onchange=show
+</script>
+</html>

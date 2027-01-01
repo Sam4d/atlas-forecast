@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from atlas.batch import ROOT
+from atlas.config import settings
 from atlas.jobs.lake import source
 
 
@@ -23,7 +24,7 @@ def render(root):
         raise ValueError("Run forecast and verify recovery on the same snapshot first")
     with (run.parent / "zones.csv").open() as f:
         rows = list(csv.DictReader(f))
-    html = Path("docs/template.html").read_text()
+    html = Path("docs/template.html").read_text().replace("{{month}}", settings.month)
     cards, sections, folds = [], [], []
     for h, m in report["metrics"].items():
         a, b = m["seasonal"]["wape"], m["lightgbm"]["wape"]
@@ -31,7 +32,7 @@ def render(root):
             <div class="bar" style="width:{250 * b}%"></div>LightGBM
             <div class="bar base" style="width:{250 * a}%"></div>Weekly baseline · {a:.2%}
             <p>MAE &nbsp; {m["lightgbm"]["mae"]:.3f} vs {m["seasonal"]["mae"]:.3f}</p></article>""")
-        first,second = m["folds"]
+        first, second = m["folds"]
         folds.append(f"""<tr><td>{int(h)} min</td><td>{first[0]["wape"]:.2%} / {first[1]["wape"]:.2%}</td>
         <td>{second[0]["wape"]:.2%} / {second[1]["wape"]:.2%}</td></tr>""")
         items = []

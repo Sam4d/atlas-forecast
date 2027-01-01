@@ -115,7 +115,7 @@ class BatchTests(unittest.TestCase):
             b, "urlopen", return_value=io.BytesIO(self.path.read_bytes())
         ) as get:
             saved = b.download(self.root / "raw")
-        get.assert_called_once_with(b.CONFIG["url"], timeout=90)
+        get.assert_called_once_with(b.CONFIG["url"], timeout=b.settings.timeout_s)
         self.assertEqual(saved.stem, b.digest(self.path))
         result = b.ingest(saved, self.root, live=True)
         capacity.assert_called()

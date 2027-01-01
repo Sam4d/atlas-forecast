@@ -1,0 +1,11 @@
+groups:
+  - name: atlas
+    rules:
+      - alert: AtlasBacklog
+        expr: atlas_lag > 0
+        for: 6s
+        annotations:
+          summary: 'Run {{ $labels.run }} has {{ $value }} outstanding deliveries'
+      - alert: AtlasUnavailable
+        expr: up{job="atlas"} == 0
+        for: 30s

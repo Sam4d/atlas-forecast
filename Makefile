@@ -48,3 +48,68 @@ pipeline: audit compare iceberg forecast replay report
 .PHONY: report
 report:
 	$(PY) -m atlas.report
+
+COMPOSE = docker compose --env-file artifacts/local.env --profile stream
+.PHONY: platform stream-up monitor-up stream-down drill backfill
+platform: setup
+	$(PY) -m pip install -r requirements-platform.txt
+artifacts/local.env:
+	@mkdir -p artifacts
+	@umask 077 && echo ATLAS_PASSWORD=$$(openssl rand -hex 24) > $@
+stream-up: artifacts/local.env
+	$(COMPOSE) up -d --wait
+monitor-up: artifacts/local.env
+	$(COMPOSE) --profile monitor up -d --build --wait
+stream-down:
+	$(COMPOSE) --profile monitor --profile cdc down
+drill: stream-up
+	./atlas stream drill --events $(or $(EVENTS),10000) --crash $(or $(CRASH),after-db)
+backfill:
+	./atlas ingest --start "$(START)" --end "$(END)"
+.PHONY: cdc
+cdc: artifacts/local.env
+	$(COMPOSE) --profile cdc up -d --wait
+	@set -a; . ./artifacts/local.env; $(PY) -m atlas.cdc
+.PHONY: warehouse workload
+artifacts/dbt-env/bin/dbt: requirements-dbt.txt
+	python3 -m venv artifacts/dbt-env
+	artifacts/dbt-env/bin/python -m pip install -r requirements-dbt.txt
+	touch $@
+warehouse: artifacts/dbt-env/bin/dbt
+	$(PY) -m atlas.warehouse
+workload:
+	$(PY) -m atlas.workload --count $(or $(EVENTS),10000)
+
+.PHONY: dev lint api-test serve airflow-setup airflow-test flink
+dev:
+	$(PY) -m pip install -r requirements-dev.txt
+lint:
+	.venv/bin/ruff check --isolated src tests integration airflow/dags benchmarks monitoring
+	.venv/bin/ruff format --isolated --check src tests integration airflow/dags benchmarks monitoring
+	.venv/bin/mypy --ignore-missing-imports src/atlas/config.py
+api-test:
+	$(PY) -m pytest -q integration
+serve:
+	@test -n "$$ATLAS_API_TOKEN" || { echo 'Set ATLAS_API_TOKEN first'; exit 1; }
+	$(PY) -m uvicorn atlas.api:app --host 127.0.0.1 --port 18000 --limit-concurrency 16
+airflow-setup:
+	python3 -m venv artifacts/airflow-env
+	artifacts/airflow-env/bin/python -m pip install -r requirements-airflow.txt
+	@umask 077; test -f artifacts/airflow.key || artifacts/airflow-env/bin/python -c 'from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())' > artifacts/airflow.key
+	airflow/local db migrate
+airflow-test:
+	airflow/local dags test atlas_monthly "$(MONTH)-01" -c '{"month":"$(MONTH)"}'
+flink: stream-up
+	$(PY) -m atlas.flink "$(RUN)"
+
+.PHONY: quality
+quality:
+	$(PY) -m atlas.quality
+
+.PHONY: platform-demo
+platform-demo: monitor-up
+	./atlas dataset register boundaries fixtures/cases.csv --owner transportation
+	./atlas ingest boundaries
+	./atlas ingest
+	$(MAKE) audit lake iceberg warehouse forecast replay report
+	@set -a; . ./artifacts/local.env; $(PY) -m atlas.demonstration

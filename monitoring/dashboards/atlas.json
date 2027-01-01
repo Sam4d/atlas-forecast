@@ -1,0 +1,122 @@
+{
+  "uid": "atlas-stream",
+  "title": "Atlas recovery",
+  "schemaVersion": 39,
+  "refresh": "5s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Lag",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "atlas"
+      },
+      "targets": [
+        {
+          "expr": "atlas_lag",
+          "legendFormat": "{{run}}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "h": 8,
+        "w": 12
+      }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Deliveries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "atlas"
+      },
+      "targets": [
+        {
+          "expr": "atlas_deliveries",
+          "legendFormat": "{{run}}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "h": 8,
+        "w": 12
+      }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Duplicates",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "atlas"
+      },
+      "targets": [
+        {
+          "expr": "atlas_duplicates",
+          "legendFormat": "{{run}}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "h": 8,
+        "w": 12
+      }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Late",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "atlas"
+      },
+      "targets": [
+        {
+          "expr": "atlas_late",
+          "legendFormat": "{{run}}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "h": 8,
+        "w": 12
+      }
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Rejected",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "atlas"
+      },
+      "targets": [
+        {
+          "expr": "atlas_rejected",
+          "legendFormat": "{{run}}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "h": 8,
+        "w": 12
+      }
+    }
+  ]
+}

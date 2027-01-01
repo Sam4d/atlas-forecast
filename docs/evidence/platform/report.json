@@ -1,0 +1,13 @@
+{
+  "compact": {
+    "bytes": 33517564,
+    "files": 5
+  },
+  "groups": 192605,
+  "input_hash": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+  "pickups": 2996411,
+  "tiny": {
+    "bytes": 36991408,
+    "files": 33
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2027-01-01T16:52:29.140994+00:00",
+  "snapshot": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20-f494ef6130002b76cf3e1d24db966660dd62d66f7e7a77dd529bce1d7fd9097e",
+  "violations": {
+    "count_difference": 0,
+    "empty_partition": 0,
+    "invalid_identity": 0,
+    "invalid_times": 0,
+    "invalid_values": 0,
+    "projection_differences": 0,
+    "repeated_positions": 0,
+    "window_differences": 0
+  }
+}

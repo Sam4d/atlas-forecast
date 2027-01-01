@@ -1,0 +1,15 @@
+{
+  "booking": "5785ffb5-a9e6-4bdc-90a4-1c379e33ebaf",
+  "changes": [
+    "c",
+    "u",
+    "d",
+    "tombstone"
+  ],
+  "outbox": [
+    "INSERT",
+    "UPDATE",
+    "DELETE"
+  ],
+  "slot_lag_bytes": 6344
+}

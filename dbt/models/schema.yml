@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: stg_trips
+    description: One validated taxi row from the active source file inside its local pickup month.
+  - name: dim_zone
+    description: TLC pickup zone identifier domain used by the trip validator.
+    columns:
+      - name: zone_id
+        data_tests: [unique, not_null]
+  - name: fact_zone_demand
+    description: One observed zone per nonempty UTC quarter hour and source month. Pickups count rows. Booked fare sums signed fare cents, excluding tips and tolls.
+    columns:
+      - name: zone_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_zone')
+                field: zone_id
+      - name: pickups
+        data_tests: [not_null]
+  - name: monthly_zone
+    description: Observed trips and signed fare dollars by zone and month, summed over fact windows. Does not measure unserved demand or settled payments.

@@ -20,10 +20,12 @@ from zoneinfo import ZoneInfo
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-CONFIG = json.loads(Path("data/manifest.json").read_text())
+from atlas.config import DEFAULT, settings
+
+CONFIG = settings.source
 NY = ZoneInfo(CONFIG["timezone"])
 SEED = CONFIG["seed"]
-ROOT = Path("artifacts")
+ROOT = Path(settings.root)
 PICK, DROP = "tpep_pickup_datetime", "tpep_dropoff_datetime"
 ZONE, FARE = "PULocationID", "fare_amount"
 LOCAL = pa.timestamp("us")
@@ -161,7 +163,7 @@ def event(row, index, sha, delay):
 def ingest(path, root=ROOT, live=False):
     started = time.perf_counter()
     dataset = CONFIG["dataset"] if live else "yellow_fixture"
-    month = CONFIG["partition"]
+    month = CONFIG["partition"] if live else DEFAULT["partition"]
     base = root / dataset / month
     base.mkdir(parents=True, exist_ok=True)
     sha = digest(path)
@@ -176,7 +178,9 @@ def ingest(path, root=ROOT, live=False):
             pq.ParquetWriter(stage / "quarantine.parquet", REJECT) as bad,
         ):
             for batch in source.iter_batches(
-                16384, columns=SOURCE.names, use_threads=False
+                settings.batch_size if live else 16384,
+                columns=SOURCE.names,
+                use_threads=False,
             ):
                 if live:
                     check_capacity()
@@ -262,7 +266,10 @@ def download(raw=Path("data/raw")):
     raw.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=raw) as temp:
         path = Path(temp) / "month.parquet"
-        with urlopen(CONFIG["url"], timeout=90) as response, path.open("wb") as out:
+        with (
+            urlopen(CONFIG["url"], timeout=settings.timeout_s) as response,
+            path.open("wb") as out,
+        ):
             shutil.copyfileobj(response, out)
         with pq.ParquetFile(path) as source:
             validate(source.schema_arrow)

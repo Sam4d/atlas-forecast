@@ -1,0 +1,17 @@
+{
+  "bytes_scanned": null,
+  "engine": "duckdb",
+  "first_s": 0.17488318499817979,
+  "groups": 192605,
+  "jvm_peak_kib": null,
+  "median_s": 0.15529575700202258,
+  "pickups": 2996411,
+  "python_peak_kib": 221672,
+  "snapshot": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20-f494ef6130002b76cf3e1d24db966660dd62d66f7e7a77dd529bce1d7fd9097e",
+  "version": "2.0.1",
+  "warm_s": [
+    0.15140941699792165,
+    0.15669703199819196,
+    0.15529575700202258
+  ]
+}

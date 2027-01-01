@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export PYTHONPATH=src
+if [ -f artifacts/local.env ] && [ -z "${ATLAS_PASSWORD:-}" ]; then
+    export ATLAS_PASSWORD="$(sed -n 's/^ATLAS_PASSWORD=//p' artifacts/local.env)"
+fi
+case "${1:-}" in
+    stream) shift; exec .venv/bin/python -m atlas.stream "$@";;
+    reconcile) shift; exec .venv/bin/python -m atlas.stream reconcile "$@";;
+    recover) shift; exec .venv/bin/python -m atlas.stream consume "$@";;
+    *) exec .venv/bin/python -m atlas "$@";;
+esac

@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from atlas.batch import fixture
+from atlas.config import settings
 from atlas.forecast import START, WEEK, features, grid, scores
 from atlas.jobs.lake import SQL, connect
 from atlas.replay import exercise
@@ -26,7 +27,7 @@ class ReplayTest(unittest.TestCase):
                 root / "yellow_fixture" / "2024-01" / m["snapshot"] / "events.parquet"
             )
             trips = f"""(SELECT row_number,zone_id,epoch(pickup_utc)::BIGINT pickup_s,
-                epoch(available_utc)::BIGINT available_s,'2024-01' pickup_month FROM '{source}')"""
+                epoch(available_utc)::BIGINT available_s,'{settings.month}' pickup_month FROM '{source}')"""
             with connect() as db:
                 db.execute(f"CREATE VIEW trips AS FROM {trips}")
                 db.execute(f"COPY ({SQL}) TO '{root}/truth.parquet' (FORMAT parquet)")
@@ -34,7 +35,7 @@ class ReplayTest(unittest.TestCase):
                     db.execute(f"SELECT sum(pickups) FROM ({SQL})").fetchone()[0], 996
                 )
             report = exercise(root, trips)
-            self.assertEqual(report["duplicates"], 996)
+            self.assertEqual(report["duplicates"], min(996, settings.replay_size))
             self.assertEqual(report["different_rows"], 0)
             self.assertGreater(report["late"], 0)
 

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas | January 2024 backtest</title>
+<title>Atlas | {{month}} backtest</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;background:#f7f6f0;color:#123739;font:16px/1.55 system-ui;max-width:1020px;padding:4vw}
 header{border-bottom:2px solid;padding-bottom:12px;letter-spacing:.13em;font-size:13px;font-weight:bold}
@@ -15,14 +15,14 @@ th,td{text-align:right;padding:8px;border-bottom:1px solid #ddd}th{position:stic
 th:first-child,td:first-child{text-align:left}.win{color:#06715d}.loss{color:#a54427}
 footer{margin-top:32px;font-size:13px;overflow-wrap:anywhere}
 </style>
-<header>ATLAS &nbsp; / &nbsp; NYC YELLOW TAXIS &nbsp; / &nbsp; JAN 2024</header>
+<header>ATLAS &nbsp; / &nbsp; NYC YELLOW TAXIS &nbsp; / &nbsp; {{month}}</header>
 <main><h1>Forecasting pickups when trips arrive late</h1>
 <p>Two rolling tests across 263 taxi zones compare LightGBM with the same period a week earlier. Pickup times come from NYC TLC. Arrival delays are simulated.</p>
 <section>{{cards}}</section>
 <p>Lower errors are better. WAPE divides total absolute error by total pickups. Bars share a 0–40% scale. MAE measures the average miss in pickups per zone and forecast.</p>
 <h2>Where the advantage changes</h2>
-<p>WAPE by test period, shown as weekly baseline / LightGBM. One month gives limited evidence about other seasons.</p><div class="scroll"><table><thead><tr><th>Horizon</th><th>Jan 22–26</th><th>Jan 27–31</th></tr></thead><tbody>{{folds}}</tbody></table></div>
+<p>WAPE by test period, shown as weekly baseline / LightGBM. One month gives limited evidence about other seasons.</p><div class="scroll"><table><thead><tr><th>Horizon</th><th>First fold</th><th>Second fold</th></tr></thead><tbody>{{folds}}</tbody></table></div>
 <h2>Zone results</h2><p>Ranked by total target volume. Positive values show how many pickups LightGBM saved in average absolute error. Longer forecast windows overlap.</p>
 {{zones}}
-<h2>Recovery check</h2><p>After a forced worker restart, {{late}} late arrivals were repaired. The corrected counts matched all {{total}} January pickups with no changes to saved forecasts.</p>
+<h2>Recovery check</h2><p>After a forced worker restart, {{late}} late arrivals were repaired. The corrected counts matched all {{total}} {{month}} pickups with no changes to saved forecasts.</p>
 </main><footer>Source SHA-256 · {{hash}}</footer></html>

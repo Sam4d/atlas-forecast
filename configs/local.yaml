@@ -1,0 +1,8 @@
+version: 1
+workers: 2
+memory_mb: 1500
+batch_size: 16384
+replay_size: 100000
+lateness_s: 1800
+broker: localhost:19092
+dsn_env: ATLAS_DSN

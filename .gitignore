@@ -12,3 +12,13 @@ data/*
 .ruff_cache/
 .sparkStaging/
 spark-warehouse/
+dbt/logs/
+dbt/target/
+dbt/dbt_packages/
+dbt/.user.yml
+.mypy_cache/
+.pytest_cache/
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan

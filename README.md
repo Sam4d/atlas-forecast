@@ -4,6 +4,24 @@ How many pickups will a zone see in the next 15 minutes when recent trips are st
 
 [Architecture](#architecture) · [Results](#results) · [Run locally](#run-locally) · [Design FAQ](#design-faq) · [Roadmap](#roadmap)
 
+## Atlas 2.0 local platform
+
+[Operator guide](docs/platform.md) · [Audit](docs/audit/current-architecture.md) · [Phase tracker](docs/audit/engineering-roadmap.md) · [New evidence](docs/evidence/platform/)
+
+The original January experiment below is still reproducible. The local platform now supports monthly backfills, registered file datasets, Kafka recovery, PostgreSQL change capture, Flink replay, dbt, Airflow and a read-only API. After an intentional crash on a **one-million-event** run, the consumer handled 5,000 redeliveries. [PostgreSQL](docs/evidence/platform/drills.json) and [Flink](docs/evidence/platform/flink.json) matched the independent batch counts for all 73,646 windows.
+
+To try this on synthetic data, run the following from the project root with Docker Compose available.
+
+```bash
+make platform verify
+make monitor-up
+./atlas stream drill --fixture --events 996
+make cdc
+make stream-down
+```
+
+For the integrated live-month test run `make platform engines` followed by `make platform-demo`. See [the console preview](docs/evidence/platform/console.png) and [the API instructions](docs/platform.md#warehouse-and-serving).
+
 ## The gap
 
 A trip starts at 09:05. The feed delivers it at 09:23. A historical report can count the pickup in the 09:00 window. A forecast issued at 09:15 could never have seen it. Training on the corrected history without tracking arrival times gives the model an unfair advantage.
@@ -111,8 +129,8 @@ A zero means there were no recorded pickups in that interval. Unserved requests 
 
 ## Roadmap
 
-1. **Test more months.** Measure how the longer horizons perform across holidays, seasonal changes and daylight-saving transitions.
+1. **Test more months.** January and February 2024 have passed locally. Measure how the longer horizons perform across holidays, seasonal changes and daylight-saving transitions.
 2. **Vary the delays.** Compare the uniform simulation with bursts, outages and zone-specific reporting patterns.
-3. **Extend recovery testing.** Repeat the crash drill with a persistent broker and measure how long it takes to catch up under continuous arrivals.
+3. **Extend recovery testing.** Extend the single-partition Kafka tests to multi-broker failover and concurrent consumers.
 
 [Data contract and audit](docs/A1.md) · [Experiment report](docs/results.md) · [Forecast metrics](docs/evidence/metrics.json) · [Locked environment](requirements-lock.txt)

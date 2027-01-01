@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2027-01-01T16:48:08.171589+00:00",
+  "crash": "after-db",
+  "deliveries": 1494,
+  "different_rows": 0,
+  "duplicates": 498,
+  "elapsed_s": 14.389434163997066,
+  "events": 996,
+  "forecast_files": 0,
+  "kafka_offset": 996,
+  "late": 36,
+  "next_offset": 996,
+  "recovery_s": 9.438705323002068,
+  "rejected": 0,
+  "run": "ad2c15382e5a49909c3f4ab68e7b98f6",
+  "snapshot": "b225eb0a67f347a30d3f4f3a074aae0ccc33e549f7be925dbcabd90030900f55-eaad61afabf3af0be7d4e338a9b2ae52d19df4e8449a618579ab8f3b02ac96d7",
+  "source_sha256": "bf8fbe901f310f5072b04072aaab6a33d014b3f514db55ed3253b448e046f068"
+}
