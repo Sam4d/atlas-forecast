@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic operator failure test",
+  "outage_seconds": 10800,
+  "deliveries": 20000,
+  "unique_backlog": 10000,
+  "visible_before_arrival": 0,
+  "method": "weekly fallback",
+  "forecast_before_sha256": "0982250c1d6541b7719d8c179affedacb17773fbbb0e610b5b15452c6bba2ea9",
+  "forecast_after_sha256": "0982250c1d6541b7719d8c179affedacb17773fbbb0e610b5b15452c6bba2ea9",
+  "target_pickups": 15,
+  "captured": 15
+}

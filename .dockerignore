@@ -8,3 +8,4 @@
 !sql/counts.sql
 !data/manifest.json
 !src/atlas/console.html
+!configs/zones.json

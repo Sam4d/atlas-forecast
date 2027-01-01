@@ -33,8 +33,8 @@ def grid(pickup, arrival, zone, n=N, z=Z):
     """Each row is a forecast origin. A feed gap means no citywide arrivals in (t-15,t]."""
     bucket = (pickup - START) // 900
     ready = (arrival - START + 899) // 900
-    if np.any(arrival < pickup) or np.any(arrival - pickup > 3600):
-        raise ValueError("Expected the bounded A1 delay model")
+    if np.any(arrival < pickup):
+        raise ValueError("Arrival precedes pickup")
     if np.any((bucket < 0) | (bucket >= n) | (zone < 1) | (zone > z)):
         raise ValueError("Outside grid")
     truth = np.zeros((n, z), dtype=np.int32)
@@ -45,19 +45,37 @@ def grid(pickup, arrival, zone, n=N, z=Z):
         origin = bucket + k
         mask = (origin < n) & (ready <= origin)
         np.add.at(lags[:, :, k - 1], (origin[mask], zone[mask] - 1), 1)
-    missing = np.bincount(ready, minlength=n)[:n] == 0
-    return truth, lags, missing
+    missing = np.bincount(ready[ready < n], minlength=n) == 0
+    # Keep sparse corrections for records that outlive the training embargo.
+    slow = ready > bucket + 5
+    return truth, lags, missing, (bucket[slow], zone[slow] - 1, ready[slow])
 
 
 def totals(y, origins, horizon):
     return sum(y[origins + k] for k in range(horizon))
 
 
+def known_totals(data, starts, horizon, cutoffs):
+    """Subtract arrivals that were still unavailable at each forecast or fit."""
+    values = totals(data[0], starts, horizon)
+    bucket, zone, ready = data[3]
+    if not len(bucket):
+        return values
+    # The same target bucket can belong to several overlapping horizons.
+    index = np.full(len(data[0]), -1, dtype=int)
+    index[starts] = np.arange(len(starts))
+    limits = np.broadcast_to(cutoffs, len(starts))
+    for k in range(horizon):
+        pos = index[bucket - k]
+        hidden = (bucket >= k) & (pos >= 0) & (ready > limits[pos])
+        np.add.at(values, (pos[hidden], zone[hidden]), -1)
+    return values
+
+
 def features(data, origins, horizon):
-    y, lags, missing = data
+    y, lags, missing = data[:3]
     if origins.min() < WEEK or horizon not in (1, 2, 4):
         raise ValueError("Insufficient seasonal history or unsupported horizon")
-    # Daily and weekly labels have fully matured under A1's one-hour bound.
     zones = y.shape[1]
     x = np.empty((len(origins), zones, len(COLUMNS)), dtype=np.float32)
     x[:, :, 0] = np.arange(1, zones + 1)
@@ -65,8 +83,8 @@ def features(data, origins, horizon):
     x[:, :, 1] = np.array([d.weekday() for d in local])[:, None]
     x[:, :, 2] = np.array([d.hour * 4 + d.minute // 15 for d in local])[:, None]
     x[:, :, 3:7] = lags[origins]
-    x[:, :, 7] = totals(y, origins - DAY, horizon)
-    x[:, :, 8] = totals(y, origins - WEEK, horizon)
+    x[:, :, 7] = known_totals(data, origins - DAY, horizon, origins)
+    x[:, :, 8] = known_totals(data, origins - WEEK, horizon, origins)
     x[:, :, 9] = missing[origins, None]
     return x.reshape(-1, len(COLUMNS))
 
@@ -103,7 +121,7 @@ def train(root, out):
     import lightgbm as lgb
 
     data, changed = load_grid(root)
-    y, lags, missing = data
+    y, lags, missing = data[:3]
     np.savez_compressed(
         out / "grid.npz", counts=y, known_lags=lags, feed_missing=missing
     )
@@ -126,7 +144,7 @@ def train(root, out):
             x = features(data, fit, h)
             dataset = lgb.Dataset(
                 x,
-                label=totals(y, fit, h).ravel(),
+                label=known_totals(data, fit, h, start).ravel(),
                 feature_name=COLUMNS,
                 categorical_feature=["zone", "weekday"],
             )

@@ -212,6 +212,22 @@ def reconciliation(month: Month = settings.month):
     return read(lake(month) / "recovery.json")
 
 
+@api.get("/dispatch")
+def dispatch(source: Literal["bike", "taxi"] = "bike"):
+    """Read the collector's last locked decision without starting any ingestion."""
+    import sqlite3
+    import time
+    from contextlib import closing
+
+    from atlas.dispatch import dashboard
+
+    path = ROOT / "decision" / "dispatch.sqlite"
+    if not path.exists():
+        raise HTTPException(404, "Run the dispatch collector first")
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
+        return dashboard(db, source, time.time())
+
+
 app.include_router(api)
 
 

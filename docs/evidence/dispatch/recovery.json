@@ -1,0 +1,58 @@
+{
+  "alerts": [
+    {
+      "metric": {
+        "alertname": "AtlasBacklog",
+        "alertstate": "firing",
+        "instance": "exporter:9100",
+        "job": "atlas",
+        "run": "f7e2b929d9ed4181b5f3cb4533bc07be"
+      },
+      "value": [
+        1798830614.289,
+        "1"
+      ]
+    }
+  ],
+  "final_lag": [
+    {
+      "metric": {
+        "__name__": "atlas_lag",
+        "instance": "exporter:9100",
+        "job": "atlas",
+        "run": "f7e2b929d9ed4181b5f3cb4533bc07be"
+      },
+      "value": [
+        1798830617.301,
+        "0"
+      ]
+    }
+  ],
+  "flink": {
+    "different_rows": 0,
+    "elapsed_s": 15.682789879996562,
+    "events": 20000,
+    "groups": 1337,
+    "run": "f7e2b929d9ed4181b5f3cb4533bc07be",
+    "updates": 20000
+  },
+  "incident": {
+    "completed_utc": "2027-01-01T19:10:14.276600+00:00",
+    "crash": "after-db",
+    "deliveries": 25000,
+    "different_rows": 0,
+    "duplicates": 5000,
+    "elapsed_s": 24.584462916995108,
+    "events": 20000,
+    "forecast_files": 15,
+    "kafka_offset": 20000,
+    "late": 8998,
+    "next_offset": 20000,
+    "overlapping_production": true,
+    "recovery_s": 15.669152673995995,
+    "rejected": 0,
+    "run": "f7e2b929d9ed4181b5f3cb4533bc07be",
+    "snapshot": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510-4ac9abe6515a921eb680b7cb61688505a7dd1092be2ffb6f67a1e58362026262",
+    "source_sha256": "9e3eebc89c0a9348392c7938dc3c3ac42972257ed220a688e9d72152f4aa5311"
+  }
+}

@@ -6,6 +6,7 @@ RUN grep -E '^(numpy|duckdb|pyarrow)==' requirements.txt > runtime.txt && \
     pip install --no-cache-dir -r runtime.txt
 COPY src/atlas ./src/atlas
 COPY sql/counts.sql ./sql/
+COPY configs/zones.json ./configs/
 COPY data/manifest.json ./data/
 ENV PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
 USER 65532

@@ -1,0 +1,4290 @@
+{
+  "inputs": {
+    "files": [
+      {
+        "month": "2023-10",
+        "sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+        "raw": 3522285,
+        "used": 3490342
+      },
+      {
+        "month": "2023-11",
+        "sha256": "af203de0e73a92d640121f02a34326f25037d62380fc406237c87c2a4231ae58",
+        "raw": 3339715,
+        "used": 3302641
+      },
+      {
+        "month": "2023-12",
+        "sha256": "ab4f4db11cb31484747f62eb507c13fcfaff290aaf59c13e6465dea0b1166b9c",
+        "raw": 3376567,
+        "used": 3360786
+      },
+      {
+        "month": "2024-01",
+        "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+        "raw": 2964624,
+        "used": 2952576
+      },
+      {
+        "month": "2024-02",
+        "sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+        "raw": 3007526,
+        "used": 2996405
+      },
+      {
+        "month": "2024-03",
+        "sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823",
+        "raw": 3582628,
+        "used": 3568928
+      },
+      {
+        "month": "2024-04",
+        "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+        "raw": 3514289,
+        "used": 3501412
+      },
+      {
+        "month": "2024-05",
+        "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+        "raw": 3723833,
+        "used": 3709928
+      },
+      {
+        "month": "2024-06",
+        "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+        "raw": 3539193,
+        "used": 3525613
+      },
+      {
+        "month": "2024-07",
+        "sha256": "af12d6b04daeb78550799ae99933d495b27d715b6dbb0fad9bb750a4537d3070",
+        "raw": 3076903,
+        "used": 3065111
+      },
+      {
+        "month": "2024-08",
+        "sha256": "7315643dd16bafc03e27d9903edbfd35404c2550a695d0da0a3e73852d940cfb",
+        "raw": 2979183,
+        "used": 2968715
+      },
+      {
+        "month": "2024-09",
+        "sha256": "2f42e4a383a6635de803001462848d0aee2b47f6ce899126805d2d05361fb843",
+        "raw": 3633030,
+        "used": 3621195
+      },
+      {
+        "month": "2024-10",
+        "sha256": "d19fe05aa0b259af24eb47051735293287f1e6dc263ba04030ec1ab4c6ec2650",
+        "raw": 3833771,
+        "used": 3821230
+      },
+      {
+        "month": "2024-11",
+        "sha256": "5ef321876de5007a7c147a347389133fc94fd7ac28f82eb1d57d8f2cf05cfd3b",
+        "raw": 3646369,
+        "used": 3623588
+      },
+      {
+        "month": "2024-12",
+        "sha256": "41ebf7db80bebde60c58e5143c14cdf38ad04a0f3e3ff44215b3e240d55f6c78",
+        "raw": 3668371,
+        "used": 3656499
+      },
+      {
+        "month": "2025-01",
+        "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+        "raw": 3475226,
+        "used": 3465553
+      },
+      {
+        "month": "2025-02",
+        "sha256": "037cba555a73663f3a51a2c27816e40e3feb364769942bdf122b9da31e377bd3",
+        "raw": 3577543,
+        "used": 3568777
+      },
+      {
+        "month": "2025-03",
+        "sha256": "20c4b77cce457b7cfdae77c5069ca7dc91c167f876a41467f4502ab69487a186",
+        "raw": 4145257,
+        "used": 4135904
+      },
+      {
+        "month": "2025-04",
+        "sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28",
+        "raw": 3970553,
+        "used": 3961383
+      },
+      {
+        "month": "2025-05",
+        "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+        "raw": 4591845,
+        "used": 4582017
+      },
+      {
+        "month": "2025-06",
+        "sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6",
+        "raw": 4322960,
+        "used": 4314101
+      },
+      {
+        "month": "2025-07",
+        "sha256": "1efa6a0458dc60341f7f81dcbb5015af731f42d1a109f4e0d594dd46970fd4ef",
+        "raw": 3898963,
+        "used": 3890578
+      },
+      {
+        "month": "2025-08",
+        "sha256": "b982ace703e3564d92e94edae5ec93515f4f1fb07a5b95e7404c32464c1a6a89",
+        "raw": 3574091,
+        "used": 3566445
+      },
+      {
+        "month": "2025-09",
+        "sha256": "cd39b9901f01d1fd752d45cbaec91ee5f68c4dddf9e261e938c1dbab404644c7",
+        "raw": 4251015,
+        "used": 4242776
+      },
+      {
+        "month": "2025-10",
+        "sha256": "e1f63caf331bc6230d9c6f757cb88e55fdc2bddde185fb414d2c947abdc773c3",
+        "raw": 4428699,
+        "used": 4420124
+      },
+      {
+        "month": "2025-11",
+        "sha256": "2cf2f3127f96d4d5dea30f8afe05119cf8e4ba57bd9e60b789d3f296fc8459ab",
+        "raw": 4181444,
+        "used": 4159076
+      },
+      {
+        "month": "2025-12",
+        "sha256": "eaba7ff61ebb6453fc6f673fda43d621380307f869b768b124992e8486c785e1",
+        "raw": 4305006,
+        "used": 4297370
+      }
+    ],
+    "cube_hash": "3b0e61418bb8aaec20f07e0e997a807835f1d39db55e3cbff1cd683c020c96dc"
+  },
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.5",
+  "duckdb": "2.0.1",
+  "15": {
+    "origins": 70016,
+    "days": 731,
+    "chosen": "trend",
+    "annual": {
+      "fixed": {
+        "mae": 2.96122,
+        "wape": 0.66681,
+        "top10_share": 0.378287,
+        "covered": 0.972451,
+        "mean_width": 10.2292
+      },
+      "recent": {
+        "mae": 1.74039,
+        "wape": 0.391901,
+        "top10_share": 0.404548,
+        "covered": 0.970072,
+        "mean_width": 6.5139
+      },
+      "last_week": {
+        "mae": 1.54793,
+        "wape": 0.348564,
+        "top10_share": 0.412435,
+        "covered": 0.958008,
+        "mean_width": 6.1556
+      },
+      "four_weeks": {
+        "mae": 1.31535,
+        "wape": 0.296191,
+        "top10_share": 0.421401,
+        "covered": 0.973355,
+        "mean_width": 5.3682
+      },
+      "trend": {
+        "mae": 1.19354,
+        "wape": 0.268761,
+        "top10_share": 0.422776,
+        "covered": 0.976728,
+        "mean_width": 5.0171
+      },
+      "lightgbm": {
+        "mae": 1.31019,
+        "wape": 0.295029,
+        "top10_share": 0.424105,
+        "covered": 0.977694,
+        "mean_width": 5.0426
+      }
+    },
+    "holidays": {
+      "fixed": {
+        "mae": 2.67412,
+        "wape": 0.842271,
+        "top10_share": 0.397847,
+        "covered": 0.98473,
+        "mean_width": 10.3512
+      },
+      "recent": {
+        "mae": 1.29441,
+        "wape": 0.407703,
+        "top10_share": 0.415692,
+        "covered": 0.980899,
+        "mean_width": 5.8377
+      },
+      "last_week": {
+        "mae": 2.214,
+        "wape": 0.697347,
+        "top10_share": 0.401469,
+        "covered": 0.936769,
+        "mean_width": 5.9069
+      },
+      "four_weeks": {
+        "mae": 2.11645,
+        "wape": 0.66662,
+        "top10_share": 0.410695,
+        "covered": 0.941778,
+        "mean_width": 5.2955
+      },
+      "trend": {
+        "mae": 1.36416,
+        "wape": 0.42967,
+        "top10_share": 0.427601,
+        "covered": 0.967756,
+        "mean_width": 4.704
+      },
+      "lightgbm": {
+        "mae": 1.40079,
+        "wape": 0.441207,
+        "top10_share": 0.428806,
+        "covered": 0.969632,
+        "mean_width": 4.6593
+      }
+    },
+    "year2025": {
+      "fixed": {
+        "mae": 3.47483,
+        "wape": 0.658536,
+        "top10_share": 0.343848,
+        "covered": 0.961399,
+        "mean_width": 11.9126
+      },
+      "recent": {
+        "mae": 2.09399,
+        "wape": 0.396845,
+        "top10_share": 0.375472,
+        "covered": 0.962519,
+        "mean_width": 7.7162
+      },
+      "last_week": {
+        "mae": 1.88536,
+        "wape": 0.357306,
+        "top10_share": 0.379547,
+        "covered": 0.955381,
+        "mean_width": 7.4579
+      },
+      "four_weeks": {
+        "mae": 1.61425,
+        "wape": 0.305926,
+        "top10_share": 0.387571,
+        "covered": 0.966613,
+        "mean_width": 6.4256
+      },
+      "trend": {
+        "mae": 1.4616,
+        "wape": 0.276998,
+        "top10_share": 0.389376,
+        "covered": 0.970749,
+        "mean_width": 5.9631
+      },
+      "lightgbm": {
+        "mae": 1.55528,
+        "wape": 0.29475,
+        "top10_share": 0.390498,
+        "covered": 0.97351,
+        "mean_width": 6.0017
+      }
+    },
+    "holidays2025": {
+      "fixed": {
+        "mae": 3.10921,
+        "wape": 0.778534,
+        "top10_share": 0.345128,
+        "covered": 0.965394,
+        "mean_width": 11.7902
+      },
+      "recent": {
+        "mae": 1.62899,
+        "wape": 0.407893,
+        "top10_share": 0.372485,
+        "covered": 0.972333,
+        "mean_width": 7.1139
+      },
+      "last_week": {
+        "mae": 2.65095,
+        "wape": 0.663788,
+        "top10_share": 0.355778,
+        "covered": 0.922107,
+        "mean_width": 7.1999
+      },
+      "four_weeks": {
+        "mae": 2.54539,
+        "wape": 0.637355,
+        "top10_share": 0.364461,
+        "covered": 0.921726,
+        "mean_width": 6.3338
+      },
+      "trend": {
+        "mae": 1.68909,
+        "wape": 0.42294,
+        "top10_share": 0.379971,
+        "covered": 0.958049,
+        "mean_width": 5.7323
+      },
+      "lightgbm": {
+        "mae": 1.68381,
+        "wape": 0.421618,
+        "top10_share": 0.380872,
+        "covered": 0.959183,
+        "mean_width": 5.5575
+      }
+    },
+    "origins2025": 34960,
+    "year2025_lift_interval": {
+      "fixed": [
+        0.043672,
+        0.04749
+      ],
+      "recent": [
+        0.012949,
+        0.014799
+      ],
+      "last_week": [
+        0.008609,
+        0.011132
+      ],
+      "four_weeks": [
+        0.001095,
+        0.002556
+      ],
+      "lightgbm": [
+        -0.00126,
+        -0.000989
+      ]
+    },
+    "development": {
+      "fixed": {
+        "mae": 2.88228,
+        "wape": 0.666424,
+        "top10_share": 0.377255,
+        "covered": 0.971795,
+        "mean_width": 9.855
+      },
+      "recent": {
+        "mae": 1.68482,
+        "wape": 0.389554,
+        "top10_share": 0.405066,
+        "covered": 0.969727,
+        "mean_width": 6.3134
+      },
+      "last_week": {
+        "mae": 1.4775,
+        "wape": 0.34162,
+        "top10_share": 0.413248,
+        "covered": 0.957689,
+        "mean_width": 6.0097
+      },
+      "four_weeks": {
+        "mae": 1.26828,
+        "wape": 0.293245,
+        "top10_share": 0.421921,
+        "covered": 0.973963,
+        "mean_width": 5.2062
+      },
+      "trend": {
+        "mae": 1.16446,
+        "wape": 0.269239,
+        "top10_share": 0.423204,
+        "covered": 0.976997,
+        "mean_width": 4.9171
+      },
+      "lightgbm": {
+        "mae": 1.27725,
+        "wape": 0.295317,
+        "top10_share": 0.424525,
+        "covered": 0.977147,
+        "mean_width": 4.8566
+      }
+    },
+    "confirmation": {
+      "fixed": {
+        "mae": 3.19556,
+        "wape": 0.667848,
+        "top10_share": 0.380981,
+        "covered": 0.97478,
+        "mean_width": 11.3742
+      },
+      "recent": {
+        "mae": 1.90542,
+        "wape": 0.398218,
+        "top10_share": 0.402918,
+        "covered": 0.971181,
+        "mean_width": 7.1138
+      },
+      "last_week": {
+        "mae": 1.75592,
+        "wape": 0.366974,
+        "top10_share": 0.409912,
+        "covered": 0.959192,
+        "mean_width": 6.5977
+      },
+      "four_weeks": {
+        "mae": 1.45459,
+        "wape": 0.303999,
+        "top10_share": 0.41958,
+        "covered": 0.971699,
+        "mean_width": 5.8603
+      },
+      "trend": {
+        "mae": 1.27983,
+        "wape": 0.267474,
+        "top10_share": 0.421175,
+        "covered": 0.975981,
+        "mean_width": 5.3148
+      },
+      "lightgbm": {
+        "mae": 1.40729,
+        "wape": 0.294113,
+        "top10_share": 0.422517,
+        "covered": 0.979451,
+        "mean_width": 5.6003
+      }
+    },
+    "confirmation_lift_interval": {
+      "fixed": [
+        0.036899,
+        0.043071
+      ],
+      "recent": [
+        0.015266,
+        0.020766
+      ],
+      "last_week": [
+        0.008475,
+        0.01463
+      ],
+      "four_weeks": [
+        0.000219,
+        0.003479
+      ],
+      "lightgbm": [
+        -0.001659,
+        -0.001023
+      ]
+    },
+    "months": {
+      "2024-01": {
+        "fixed": {
+          "mae": 2.64397,
+          "wape": 0.70088,
+          "top10_share": 0.394483,
+          "covered": 0.985679,
+          "mean_width": 9.9696
+        },
+        "recent": {
+          "mae": 1.4141,
+          "wape": 0.374859,
+          "top10_share": 0.427261,
+          "covered": 0.978474,
+          "mean_width": 6.0803
+        },
+        "last_week": {
+          "mae": 1.40708,
+          "wape": 0.372999,
+          "top10_share": 0.423258,
+          "covered": 0.957839,
+          "mean_width": 5.8438
+        },
+        "four_weeks": {
+          "mae": 1.34416,
+          "wape": 0.35632,
+          "top10_share": 0.432669,
+          "covered": 0.979347,
+          "mean_width": 5.7193
+        },
+        "trend": {
+          "mae": 1.10622,
+          "wape": 0.293245,
+          "top10_share": 0.438854,
+          "covered": 0.980904,
+          "mean_width": 4.7432
+        },
+        "lightgbm": {
+          "mae": 1.211,
+          "wape": 0.321019,
+          "top10_share": 0.440224,
+          "covered": 0.983124,
+          "mean_width": 4.7679
+        }
+      },
+      "2024-02": {
+        "fixed": {
+          "mae": 2.72754,
+          "wape": 0.666494,
+          "top10_share": 0.378057,
+          "covered": 0.9659,
+          "mean_width": 8.6008
+        },
+        "recent": {
+          "mae": 1.54012,
+          "wape": 0.37634,
+          "top10_share": 0.418318,
+          "covered": 0.96899,
+          "mean_width": 5.6577
+        },
+        "last_week": {
+          "mae": 1.33566,
+          "wape": 0.326376,
+          "top10_share": 0.422985,
+          "covered": 0.962051,
+          "mean_width": 6.2095
+        },
+        "four_weeks": {
+          "mae": 1.1002,
+          "wape": 0.268842,
+          "top10_share": 0.432456,
+          "covered": 0.982947,
+          "mean_width": 5.5616
+        },
+        "trend": {
+          "mae": 1.0702,
+          "wape": 0.261511,
+          "top10_share": 0.43266,
+          "covered": 0.980866,
+          "mean_width": 4.8144
+        },
+        "lightgbm": {
+          "mae": 1.1754,
+          "wape": 0.287216,
+          "top10_share": 0.432984,
+          "covered": 0.978898,
+          "mean_width": 4.6286
+        }
+      },
+      "2024-03": {
+        "fixed": {
+          "mae": 2.98761,
+          "wape": 0.652312,
+          "top10_share": 0.36685,
+          "covered": 0.96529,
+          "mean_width": 9.597
+        },
+        "recent": {
+          "mae": 1.74776,
+          "wape": 0.381605,
+          "top10_share": 0.403264,
+          "covered": 0.963351,
+          "mean_width": 6.197
+        },
+        "last_week": {
+          "mae": 1.44733,
+          "wape": 0.316008,
+          "top10_share": 0.410773,
+          "covered": 0.947752,
+          "mean_width": 5.7723
+        },
+        "four_weeks": {
+          "mae": 1.20911,
+          "wape": 0.263995,
+          "top10_share": 0.418758,
+          "covered": 0.971443,
+          "mean_width": 4.8502
+        },
+        "trend": {
+          "mae": 1.16712,
+          "wape": 0.254827,
+          "top10_share": 0.418972,
+          "covered": 0.975276,
+          "mean_width": 4.8722
+        },
+        "lightgbm": {
+          "mae": 1.25864,
+          "wape": 0.274811,
+          "top10_share": 0.4204,
+          "covered": 0.977175,
+          "mean_width": 4.9056
+        }
+      },
+      "2024-04": {
+        "fixed": {
+          "mae": 3.02546,
+          "wape": 0.654057,
+          "top10_share": 0.375994,
+          "covered": 0.979722,
+          "mean_width": 11.0798
+        },
+        "recent": {
+          "mae": 1.778,
+          "wape": 0.384375,
+          "top10_share": 0.404428,
+          "covered": 0.970395,
+          "mean_width": 6.6747
+        },
+        "last_week": {
+          "mae": 1.46896,
+          "wape": 0.317567,
+          "top10_share": 0.4131,
+          "covered": 0.960531,
+          "mean_width": 5.9253
+        },
+        "four_weeks": {
+          "mae": 1.21537,
+          "wape": 0.262743,
+          "top10_share": 0.42141,
+          "covered": 0.977264,
+          "mean_width": 5.216
+        },
+        "trend": {
+          "mae": 1.18433,
+          "wape": 0.256034,
+          "top10_share": 0.421367,
+          "covered": 0.977374,
+          "mean_width": 5.0266
+        },
+        "lightgbm": {
+          "mae": 1.29795,
+          "wape": 0.280596,
+          "top10_share": 0.423038,
+          "covered": 0.980674,
+          "mean_width": 5.1173
+        }
+      },
+      "2024-05": {
+        "fixed": {
+          "mae": 3.09415,
+          "wape": 0.652777,
+          "top10_share": 0.380599,
+          "covered": 0.973935,
+          "mean_width": 10.5779
+        },
+        "recent": {
+          "mae": 1.8768,
+          "wape": 0.395951,
+          "top10_share": 0.40186,
+          "covered": 0.967932,
+          "mean_width": 6.7599
+        },
+        "last_week": {
+          "mae": 1.54399,
+          "wape": 0.325738,
+          "top10_share": 0.413654,
+          "covered": 0.959189,
+          "mean_width": 6.0354
+        },
+        "four_weeks": {
+          "mae": 1.30672,
+          "wape": 0.275681,
+          "top10_share": 0.421356,
+          "covered": 0.972189,
+          "mean_width": 5.1331
+        },
+        "trend": {
+          "mae": 1.22017,
+          "wape": 0.25742,
+          "top10_share": 0.42152,
+          "covered": 0.975935,
+          "mean_width": 5.0868
+        },
+        "lightgbm": {
+          "mae": 1.33324,
+          "wape": 0.281276,
+          "top10_share": 0.423059,
+          "covered": 0.976114,
+          "mean_width": 4.9457
+        }
+      },
+      "2024-06": {
+        "fixed": {
+          "mae": 3.02077,
+          "wape": 0.648979,
+          "top10_share": 0.368741,
+          "covered": 0.976714,
+          "mean_width": 10.7681
+        },
+        "recent": {
+          "mae": 1.81545,
+          "wape": 0.39003,
+          "top10_share": 0.398105,
+          "covered": 0.972287,
+          "mean_width": 7.0058
+        },
+        "last_week": {
+          "mae": 1.56083,
+          "wape": 0.335327,
+          "top10_share": 0.407112,
+          "covered": 0.956802,
+          "mean_width": 6.0997
+        },
+        "four_weeks": {
+          "mae": 1.24823,
+          "wape": 0.268168,
+          "top10_share": 0.416065,
+          "covered": 0.978253,
+          "mean_width": 5.4785
+        },
+        "trend": {
+          "mae": 1.21411,
+          "wape": 0.260839,
+          "top10_share": 0.417136,
+          "covered": 0.977706,
+          "mean_width": 5.2029
+        },
+        "lightgbm": {
+          "mae": 1.31509,
+          "wape": 0.282533,
+          "top10_share": 0.41842,
+          "covered": 0.980538,
+          "mean_width": 5.2426
+        }
+      },
+      "2024-07": {
+        "fixed": {
+          "mae": 2.75995,
+          "wape": 0.704763,
+          "top10_share": 0.388907,
+          "covered": 0.983966,
+          "mean_width": 10.5133
+        },
+        "recent": {
+          "mae": 1.54466,
+          "wape": 0.394434,
+          "top10_share": 0.407855,
+          "covered": 0.977351,
+          "mean_width": 6.3601
+        },
+        "last_week": {
+          "mae": 1.60619,
+          "wape": 0.410147,
+          "top10_share": 0.41692,
+          "covered": 0.96509,
+          "mean_width": 6.1183
+        },
+        "four_weeks": {
+          "mae": 1.3141,
+          "wape": 0.33556,
+          "top10_share": 0.428427,
+          "covered": 0.9722,
+          "mean_width": 4.8987
+        },
+        "trend": {
+          "mae": 1.13539,
+          "wape": 0.289926,
+          "top10_share": 0.4287,
+          "covered": 0.977674,
+          "mean_width": 4.7563
+        },
+        "lightgbm": {
+          "mae": 1.25252,
+          "wape": 0.319836,
+          "top10_share": 0.430579,
+          "covered": 0.979633,
+          "mean_width": 4.768
+        }
+      },
+      "2024-08": {
+        "fixed": {
+          "mae": 2.50676,
+          "wape": 0.660895,
+          "top10_share": 0.380906,
+          "covered": 0.970971,
+          "mean_width": 8.8517
+        },
+        "recent": {
+          "mae": 1.51902,
+          "wape": 0.400483,
+          "top10_share": 0.399663,
+          "covered": 0.971217,
+          "mean_width": 5.7795
+        },
+        "last_week": {
+          "mae": 1.315,
+          "wape": 0.346693,
+          "top10_share": 0.414369,
+          "covered": 0.968321,
+          "mean_width": 6.3854
+        },
+        "four_weeks": {
+          "mae": 1.1497,
+          "wape": 0.303114,
+          "top10_share": 0.42315,
+          "covered": 0.981337,
+          "mean_width": 5.2652
+        },
+        "trend": {
+          "mae": 1.10386,
+          "wape": 0.291028,
+          "top10_share": 0.422941,
+          "covered": 0.978506,
+          "mean_width": 4.7633
+        },
+        "lightgbm": {
+          "mae": 1.16427,
+          "wape": 0.306955,
+          "top10_share": 0.423965,
+          "covered": 0.979946,
+          "mean_width": 4.6198
+        }
+      },
+      "2024-09": {
+        "fixed": {
+          "mae": 3.18923,
+          "wape": 0.667087,
+          "top10_share": 0.366237,
+          "covered": 0.941907,
+          "mean_width": 8.6046
+        },
+        "recent": {
+          "mae": 1.93724,
+          "wape": 0.405211,
+          "top10_share": 0.391227,
+          "covered": 0.956888,
+          "mean_width": 6.2937
+        },
+        "last_week": {
+          "mae": 1.61698,
+          "wape": 0.338221,
+          "top10_share": 0.402127,
+          "covered": 0.940633,
+          "mean_width": 5.6782
+        },
+        "four_weeks": {
+          "mae": 1.52529,
+          "wape": 0.319043,
+          "top10_share": 0.409069,
+          "covered": 0.950259,
+          "mean_width": 4.7215
+        },
+        "trend": {
+          "mae": 1.28039,
+          "wape": 0.267818,
+          "top10_share": 0.413093,
+          "covered": 0.968552,
+          "mean_width": 4.9992
+        },
+        "lightgbm": {
+          "mae": 1.49309,
+          "wape": 0.312308,
+          "top10_share": 0.414369,
+          "covered": 0.957569,
+          "mean_width": 4.7099
+        }
+      },
+      "2024-10": {
+        "fixed": {
+          "mae": 3.1975,
+          "wape": 0.654931,
+          "top10_share": 0.381588,
+          "covered": 0.985011,
+          "mean_width": 12.4183
+        },
+        "recent": {
+          "mae": 1.94848,
+          "wape": 0.399101,
+          "top10_share": 0.402768,
+          "covered": 0.971163,
+          "mean_width": 7.2484
+        },
+        "last_week": {
+          "mae": 1.51458,
+          "wape": 0.310226,
+          "top10_share": 0.416436,
+          "covered": 0.96927,
+          "mean_width": 6.8747
+        },
+        "four_weeks": {
+          "mae": 1.23849,
+          "wape": 0.253675,
+          "top10_share": 0.425238,
+          "covered": 0.985453,
+          "mean_width": 6.7774
+        },
+        "trend": {
+          "mae": 1.22515,
+          "wape": 0.250943,
+          "top10_share": 0.42539,
+          "covered": 0.980113,
+          "mean_width": 5.5124
+        },
+        "lightgbm": {
+          "mae": 1.36397,
+          "wape": 0.279377,
+          "top10_share": 0.426083,
+          "covered": 0.98852,
+          "mean_width": 6.4372
+        }
+      },
+      "2024-11": {
+        "fixed": {
+          "mae": 3.16074,
+          "wape": 0.659262,
+          "top10_share": 0.378982,
+          "covered": 0.965494,
+          "mean_width": 10.7643
+        },
+        "recent": {
+          "mae": 1.89013,
+          "wape": 0.39424,
+          "top10_share": 0.403501,
+          "covered": 0.970267,
+          "mean_width": 7.1466
+        },
+        "last_week": {
+          "mae": 1.73955,
+          "wape": 0.362833,
+          "top10_share": 0.410563,
+          "covered": 0.953486,
+          "mean_width": 6.338
+        },
+        "four_weeks": {
+          "mae": 1.45498,
+          "wape": 0.303477,
+          "top10_share": 0.418706,
+          "covered": 0.965902,
+          "mean_width": 5.205
+        },
+        "trend": {
+          "mae": 1.29285,
+          "wape": 0.26966,
+          "top10_share": 0.420054,
+          "covered": 0.972974,
+          "mean_width": 5.1642
+        },
+        "lightgbm": {
+          "mae": 1.40212,
+          "wape": 0.292452,
+          "top10_share": 0.421907,
+          "covered": 0.973757,
+          "mean_width": 5.093
+        }
+      },
+      "2024-12": {
+        "fixed": {
+          "mae": 3.22704,
+          "wape": 0.689807,
+          "top10_share": 0.382313,
+          "covered": 0.973434,
+          "mean_width": 10.9125
+        },
+        "recent": {
+          "mae": 1.87692,
+          "wape": 0.401208,
+          "top10_share": 0.402499,
+          "covered": 0.972075,
+          "mean_width": 6.9475
+        },
+        "last_week": {
+          "mae": 2.01363,
+          "wape": 0.43043,
+          "top10_share": 0.402445,
+          "covered": 0.954562,
+          "mean_width": 6.5692
+        },
+        "four_weeks": {
+          "mae": 1.67091,
+          "wape": 0.357172,
+          "top10_share": 0.414518,
+          "covered": 0.963471,
+          "mean_width": 5.5695
+        },
+        "trend": {
+          "mae": 1.32215,
+          "wape": 0.282621,
+          "top10_share": 0.417868,
+          "covered": 0.974724,
+          "mean_width": 5.2612
+        },
+        "lightgbm": {
+          "mae": 1.45569,
+          "wape": 0.311166,
+          "top10_share": 0.419387,
+          "covered": 0.975821,
+          "mean_width": 5.2479
+        }
+      },
+      "2025-01": {
+        "fixed": {
+          "mae": 3.14015,
+          "wape": 0.709197,
+          "top10_share": 0.37353,
+          "covered": 0.962935,
+          "mean_width": 10.6882
+        },
+        "recent": {
+          "mae": 1.68481,
+          "wape": 0.38051,
+          "top10_share": 0.416633,
+          "covered": 0.971041,
+          "mean_width": 7.0151
+        },
+        "last_week": {
+          "mae": 1.70554,
+          "wape": 0.385192,
+          "top10_share": 0.40968,
+          "covered": 0.956985,
+          "mean_width": 7.2905
+        },
+        "four_weeks": {
+          "mae": 1.69908,
+          "wape": 0.383733,
+          "top10_share": 0.418749,
+          "covered": 0.964719,
+          "mean_width": 6.3115
+        },
+        "trend": {
+          "mae": 1.32074,
+          "wape": 0.298285,
+          "top10_share": 0.425366,
+          "covered": 0.973631,
+          "mean_width": 5.359
+        },
+        "lightgbm": {
+          "mae": 1.42237,
+          "wape": 0.321239,
+          "top10_share": 0.426112,
+          "covered": 0.974576,
+          "mean_width": 5.3704
+        }
+      },
+      "2025-02": {
+        "fixed": {
+          "mae": 3.42568,
+          "wape": 0.678598,
+          "top10_share": 0.34361,
+          "covered": 0.947238,
+          "mean_width": 10.2129
+        },
+        "recent": {
+          "mae": 1.93028,
+          "wape": 0.382372,
+          "top10_share": 0.393489,
+          "covered": 0.956958,
+          "mean_width": 6.8434
+        },
+        "last_week": {
+          "mae": 1.6749,
+          "wape": 0.331782,
+          "top10_share": 0.393328,
+          "covered": 0.957152,
+          "mean_width": 7.9002
+        },
+        "four_weeks": {
+          "mae": 1.38492,
+          "wape": 0.27434,
+          "top10_share": 0.401584,
+          "covered": 0.973851,
+          "mean_width": 7.1177
+        },
+        "trend": {
+          "mae": 1.34908,
+          "wape": 0.267241,
+          "top10_share": 0.402329,
+          "covered": 0.970421,
+          "mean_width": 5.7174
+        },
+        "lightgbm": {
+          "mae": 1.44171,
+          "wape": 0.285591,
+          "top10_share": 0.402783,
+          "covered": 0.972088,
+          "mean_width": 5.6157
+        }
+      },
+      "2025-03": {
+        "fixed": {
+          "mae": 3.52897,
+          "wape": 0.665942,
+          "top10_share": 0.342765,
+          "covered": 0.96862,
+          "mean_width": 12.5627
+        },
+        "recent": {
+          "mae": 2.06271,
+          "wape": 0.389247,
+          "top10_share": 0.380829,
+          "covered": 0.960775,
+          "mean_width": 7.4992
+        },
+        "last_week": {
+          "mae": 1.75139,
+          "wape": 0.3305,
+          "top10_share": 0.386514,
+          "covered": 0.954021,
+          "mean_width": 6.9948
+        },
+        "four_weeks": {
+          "mae": 1.45157,
+          "wape": 0.273922,
+          "top10_share": 0.393652,
+          "covered": 0.96878,
+          "mean_width": 5.9611
+        },
+        "trend": {
+          "mae": 1.43169,
+          "wape": 0.270171,
+          "top10_share": 0.394097,
+          "covered": 0.969039,
+          "mean_width": 5.7706
+        },
+        "lightgbm": {
+          "mae": 1.50633,
+          "wape": 0.284256,
+          "top10_share": 0.395399,
+          "covered": 0.976821,
+          "mean_width": 5.9524
+        }
+      },
+      "2025-04": {
+        "fixed": {
+          "mae": 3.49146,
+          "wape": 0.667253,
+          "top10_share": 0.355805,
+          "covered": 0.977586,
+          "mean_width": 12.6312
+        },
+        "recent": {
+          "mae": 2.05303,
+          "wape": 0.392354,
+          "top10_share": 0.388425,
+          "covered": 0.965633,
+          "mean_width": 7.6086
+        },
+        "last_week": {
+          "mae": 1.74534,
+          "wape": 0.333551,
+          "top10_share": 0.395696,
+          "covered": 0.960873,
+          "mean_width": 6.8672
+        },
+        "four_weeks": {
+          "mae": 1.44987,
+          "wape": 0.277084,
+          "top10_share": 0.403382,
+          "covered": 0.973271,
+          "mean_width": 5.8866
+        },
+        "trend": {
+          "mae": 1.4079,
+          "wape": 0.269063,
+          "top10_share": 0.40299,
+          "covered": 0.973655,
+          "mean_width": 5.8073
+        },
+        "lightgbm": {
+          "mae": 1.49734,
+          "wape": 0.286155,
+          "top10_share": 0.404671,
+          "covered": 0.977384,
+          "mean_width": 5.7857
+        }
+      },
+      "2025-05": {
+        "fixed": {
+          "mae": 3.7248,
+          "wape": 0.63626,
+          "top10_share": 0.339286,
+          "covered": 0.93236,
+          "mean_width": 11.4829
+        },
+        "recent": {
+          "mae": 2.34914,
+          "wape": 0.401274,
+          "top10_share": 0.365835,
+          "covered": 0.953403,
+          "mean_width": 8.068
+        },
+        "last_week": {
+          "mae": 2.01606,
+          "wape": 0.344378,
+          "top10_share": 0.373132,
+          "covered": 0.946989,
+          "mean_width": 7.5554
+        },
+        "four_weeks": {
+          "mae": 1.71693,
+          "wape": 0.293281,
+          "top10_share": 0.379872,
+          "covered": 0.95404,
+          "mean_width": 6.0935
+        },
+        "trend": {
+          "mae": 1.57691,
+          "wape": 0.269364,
+          "top10_share": 0.381279,
+          "covered": 0.964653,
+          "mean_width": 6.1568
+        },
+        "lightgbm": {
+          "mae": 1.65363,
+          "wape": 0.282469,
+          "top10_share": 0.382797,
+          "covered": 0.963768,
+          "mean_width": 5.9107
+        }
+      },
+      "2025-06": {
+        "fixed": {
+          "mae": 3.59424,
+          "wape": 0.631052,
+          "top10_share": 0.332813,
+          "covered": 0.975968,
+          "mean_width": 13.5817
+        },
+        "recent": {
+          "mae": 2.24128,
+          "wape": 0.393508,
+          "top10_share": 0.362358,
+          "covered": 0.965065,
+          "mean_width": 8.6296
+        },
+        "last_week": {
+          "mae": 1.98112,
+          "wape": 0.347832,
+          "top10_share": 0.369189,
+          "covered": 0.954823,
+          "mean_width": 7.9022
+        },
+        "four_weeks": {
+          "mae": 1.60021,
+          "wape": 0.280954,
+          "top10_share": 0.37648,
+          "covered": 0.975319,
+          "mean_width": 7.2785
+        },
+        "trend": {
+          "mae": 1.53073,
+          "wape": 0.268756,
+          "top10_share": 0.377911,
+          "covered": 0.973075,
+          "mean_width": 6.5594
+        },
+        "lightgbm": {
+          "mae": 1.61578,
+          "wape": 0.283687,
+          "top10_share": 0.378973,
+          "covered": 0.9813,
+          "mean_width": 6.8137
+        }
+      },
+      "2025-07": {
+        "fixed": {
+          "mae": 3.35329,
+          "wape": 0.674599,
+          "top10_share": 0.340556,
+          "covered": 0.976445,
+          "mean_width": 12.6844
+        },
+        "recent": {
+          "mae": 1.9872,
+          "wape": 0.399775,
+          "top10_share": 0.365784,
+          "covered": 0.969331,
+          "mean_width": 7.8622
+        },
+        "last_week": {
+          "mae": 1.98255,
+          "wape": 0.398839,
+          "top10_share": 0.370396,
+          "covered": 0.958305,
+          "mean_width": 7.5556
+        },
+        "four_weeks": {
+          "mae": 1.67509,
+          "wape": 0.336987,
+          "top10_share": 0.379443,
+          "covered": 0.967329,
+          "mean_width": 6.2784
+        },
+        "trend": {
+          "mae": 1.46791,
+          "wape": 0.295308,
+          "top10_share": 0.380125,
+          "covered": 0.971979,
+          "mean_width": 5.977
+        },
+        "lightgbm": {
+          "mae": 1.53993,
+          "wape": 0.309795,
+          "top10_share": 0.381356,
+          "covered": 0.976434,
+          "mean_width": 5.9468
+        }
+      },
+      "2025-08": {
+        "fixed": {
+          "mae": 2.9573,
+          "wape": 0.649006,
+          "top10_share": 0.335395,
+          "covered": 0.967011,
+          "mean_width": 10.7757
+        },
+        "recent": {
+          "mae": 1.84032,
+          "wape": 0.403875,
+          "top10_share": 0.35966,
+          "covered": 0.967175,
+          "mean_width": 7.1107
+        },
+        "last_week": {
+          "mae": 1.62046,
+          "wape": 0.355625,
+          "top10_share": 0.37147,
+          "covered": 0.970214,
+          "mean_width": 7.6996
+        },
+        "four_weeks": {
+          "mae": 1.41091,
+          "wape": 0.309636,
+          "top10_share": 0.378611,
+          "covered": 0.979606,
+          "mean_width": 6.4458
+        },
+        "trend": {
+          "mae": 1.35766,
+          "wape": 0.29795,
+          "top10_share": 0.378474,
+          "covered": 0.974582,
+          "mean_width": 5.7949
+        },
+        "lightgbm": {
+          "mae": 1.38539,
+          "wape": 0.304036,
+          "top10_share": 0.379409,
+          "covered": 0.978189,
+          "mean_width": 5.5989
+        }
+      },
+      "2025-09": {
+        "fixed": {
+          "mae": 3.65733,
+          "wape": 0.652923,
+          "top10_share": 0.338067,
+          "covered": 0.93276,
+          "mean_width": 9.8441
+        },
+        "recent": {
+          "mae": 2.26603,
+          "wape": 0.404543,
+          "top10_share": 0.365703,
+          "covered": 0.952651,
+          "mean_width": 7.3866
+        },
+        "last_week": {
+          "mae": 1.93426,
+          "wape": 0.345313,
+          "top10_share": 0.370837,
+          "covered": 0.946367,
+          "mean_width": 6.6162
+        },
+        "four_weeks": {
+          "mae": 1.74818,
+          "wape": 0.312093,
+          "top10_share": 0.378073,
+          "covered": 0.950199,
+          "mean_width": 5.5592
+        },
+        "trend": {
+          "mae": 1.51243,
+          "wape": 0.270006,
+          "top10_share": 0.382199,
+          "covered": 0.965822,
+          "mean_width": 5.8258
+        },
+        "lightgbm": {
+          "mae": 1.74587,
+          "wape": 0.31168,
+          "top10_share": 0.383162,
+          "covered": 0.954061,
+          "mean_width": 5.4788
+        }
+      },
+      "2025-10": {
+        "fixed": {
+          "mae": 3.66626,
+          "wape": 0.649199,
+          "top10_share": 0.34462,
+          "covered": 0.97361,
+          "mean_width": 13.8745
+        },
+        "recent": {
+          "mae": 2.27573,
+          "wape": 0.402972,
+          "top10_share": 0.377147,
+          "covered": 0.963951,
+          "mean_width": 8.2374
+        },
+        "last_week": {
+          "mae": 1.76293,
+          "wape": 0.312169,
+          "top10_share": 0.386283,
+          "covered": 0.966963,
+          "mean_width": 8.0452
+        },
+        "four_weeks": {
+          "mae": 1.46703,
+          "wape": 0.259772,
+          "top10_share": 0.39313,
+          "covered": 0.981949,
+          "mean_width": 7.611
+        },
+        "trend": {
+          "mae": 1.4598,
+          "wape": 0.258492,
+          "top10_share": 0.394175,
+          "covered": 0.975962,
+          "mean_width": 6.3241
+        },
+        "lightgbm": {
+          "mae": 1.56623,
+          "wape": 0.277339,
+          "top10_share": 0.394912,
+          "covered": 0.986491,
+          "mean_width": 7.3942
+        }
+      },
+      "2025-11": {
+        "fixed": {
+          "mae": 3.5369,
+          "wape": 0.642398,
+          "top10_share": 0.347955,
+          "covered": 0.956155,
+          "mean_width": 12.1559
+        },
+        "recent": {
+          "mae": 2.20827,
+          "wape": 0.401083,
+          "top10_share": 0.375709,
+          "covered": 0.962574,
+          "mean_width": 8.176
+        },
+        "last_week": {
+          "mae": 2.02613,
+          "wape": 0.368001,
+          "top10_share": 0.376181,
+          "covered": 0.948345,
+          "mean_width": 7.0949
+        },
+        "four_weeks": {
+          "mae": 1.71635,
+          "wape": 0.311736,
+          "top10_share": 0.385373,
+          "covered": 0.957081,
+          "mean_width": 5.8802
+        },
+        "trend": {
+          "mae": 1.52796,
+          "wape": 0.27752,
+          "top10_share": 0.388099,
+          "covered": 0.968171,
+          "mean_width": 5.9884
+        },
+        "lightgbm": {
+          "mae": 1.62089,
+          "wape": 0.294398,
+          "top10_share": 0.389316,
+          "covered": 0.9675,
+          "mean_width": 5.8284
+        }
+      },
+      "2025-12": {
+        "fixed": {
+          "mae": 3.63051,
+          "wape": 0.661231,
+          "top10_share": 0.337071,
+          "covered": 0.964679,
+          "mean_width": 12.3232
+        },
+        "recent": {
+          "mae": 2.22702,
+          "wape": 0.405611,
+          "top10_share": 0.36332,
+          "covered": 0.960993,
+          "mean_width": 8.1067
+        },
+        "last_week": {
+          "mae": 2.40798,
+          "wape": 0.438571,
+          "top10_share": 0.359421,
+          "covered": 0.943255,
+          "mean_width": 7.9611
+        },
+        "four_weeks": {
+          "mae": 2.02969,
+          "wape": 0.369671,
+          "top10_share": 0.370348,
+          "covered": 0.953481,
+          "mean_width": 6.701
+        },
+        "trend": {
+          "mae": 1.59026,
+          "wape": 0.289637,
+          "top10_share": 0.373499,
+          "covered": 0.967844,
+          "mean_width": 6.2613
+        },
+        "lightgbm": {
+          "mae": 1.66541,
+          "wape": 0.303323,
+          "top10_share": 0.374955,
+          "covered": 0.972891,
+          "mean_width": 6.281
+        }
+      }
+    }
+  },
+  "elapsed_s": 176.1,
+  "peak_kib": 747128,
+  "30": {
+    "origins": 69972,
+    "days": 731,
+    "chosen": "trend",
+    "annual": {
+      "fixed": {
+        "mae": 5.73445,
+        "wape": 0.645559,
+        "top10_share": 0.378362,
+        "covered": 0.965029,
+        "mean_width": 19.3293
+      },
+      "recent": {
+        "mae": 3.39713,
+        "wape": 0.382434,
+        "top10_share": 0.402807,
+        "covered": 0.95929,
+        "mean_width": 12.2416
+      },
+      "last_week": {
+        "mae": 2.60315,
+        "wape": 0.293051,
+        "top10_share": 0.415785,
+        "covered": 0.956311,
+        "mean_width": 10.2716
+      },
+      "four_weeks": {
+        "mae": 2.23582,
+        "wape": 0.251699,
+        "top10_share": 0.422037,
+        "covered": 0.966167,
+        "mean_width": 8.8518
+      },
+      "trend": {
+        "mae": 2.00062,
+        "wape": 0.225221,
+        "top10_share": 0.42283,
+        "covered": 0.969518,
+        "mean_width": 8.2298
+      },
+      "lightgbm": {
+        "mae": 2.22206,
+        "wape": 0.250149,
+        "top10_share": 0.423995,
+        "covered": 0.974113,
+        "mean_width": 8.4471
+      }
+    },
+    "holidays": {
+      "fixed": {
+        "mae": 5.16005,
+        "wape": 0.813864,
+        "top10_share": 0.398364,
+        "covered": 0.977633,
+        "mean_width": 19.5655
+      },
+      "recent": {
+        "mae": 2.44206,
+        "wape": 0.385171,
+        "top10_share": 0.414196,
+        "covered": 0.973244,
+        "mean_width": 10.8954
+      },
+      "last_week": {
+        "mae": 4.11311,
+        "wape": 0.648736,
+        "top10_share": 0.405935,
+        "covered": 0.924307,
+        "mean_width": 9.859
+      },
+      "four_weeks": {
+        "mae": 3.98896,
+        "wape": 0.629155,
+        "top10_share": 0.411993,
+        "covered": 0.922449,
+        "mean_width": 8.7585
+      },
+      "trend": {
+        "mae": 2.46576,
+        "wape": 0.38891,
+        "top10_share": 0.427507,
+        "covered": 0.953649,
+        "mean_width": 7.7112
+      },
+      "lightgbm": {
+        "mae": 2.57331,
+        "wape": 0.405872,
+        "top10_share": 0.428885,
+        "covered": 0.957088,
+        "mean_width": 7.8078
+      }
+    },
+    "year2025": {
+      "fixed": {
+        "mae": 6.67911,
+        "wape": 0.632889,
+        "top10_share": 0.343933,
+        "covered": 0.951386,
+        "mean_width": 22.6797
+      },
+      "recent": {
+        "mae": 4.05867,
+        "wape": 0.384586,
+        "top10_share": 0.373827,
+        "covered": 0.948777,
+        "mean_width": 14.5228
+      },
+      "last_week": {
+        "mae": 3.14015,
+        "wape": 0.29755,
+        "top10_share": 0.382738,
+        "covered": 0.948257,
+        "mean_width": 12.4456
+      },
+      "four_weeks": {
+        "mae": 2.7177,
+        "wape": 0.25752,
+        "top10_share": 0.388254,
+        "covered": 0.95739,
+        "mean_width": 10.6819
+      },
+      "trend": {
+        "mae": 2.42529,
+        "wape": 0.229812,
+        "top10_share": 0.389503,
+        "covered": 0.961552,
+        "mean_width": 9.8477
+      },
+      "lightgbm": {
+        "mae": 2.59811,
+        "wape": 0.246188,
+        "top10_share": 0.390372,
+        "covered": 0.968183,
+        "mean_width": 10.0014
+      }
+    },
+    "holidays2025": {
+      "fixed": {
+        "mae": 5.95711,
+        "wape": 0.747183,
+        "top10_share": 0.345394,
+        "covered": 0.952201,
+        "mean_width": 22.4801
+      },
+      "recent": {
+        "mae": 3.05676,
+        "wape": 0.3834,
+        "top10_share": 0.37084,
+        "covered": 0.961217,
+        "mean_width": 13.3588
+      },
+      "last_week": {
+        "mae": 4.887,
+        "wape": 0.612962,
+        "top10_share": 0.360155,
+        "covered": 0.897893,
+        "mean_width": 12.051
+      },
+      "four_weeks": {
+        "mae": 4.76378,
+        "wape": 0.597507,
+        "top10_share": 0.365074,
+        "covered": 0.892161,
+        "mean_width": 10.5621
+      },
+      "trend": {
+        "mae": 3.02535,
+        "wape": 0.379461,
+        "top10_share": 0.379875,
+        "covered": 0.938947,
+        "mean_width": 9.4876
+      },
+      "lightgbm": {
+        "mae": 3.03863,
+        "wape": 0.381126,
+        "top10_share": 0.380343,
+        "covered": 0.939819,
+        "mean_width": 9.235
+      }
+    },
+    "origins2025": 34938,
+    "year2025_lift_interval": {
+      "fixed": [
+        0.043713,
+        0.047523
+      ],
+      "recent": [
+        0.01473,
+        0.016577
+      ],
+      "last_week": [
+        0.005585,
+        0.00805
+      ],
+      "four_weeks": [
+        0.000564,
+        0.00197
+      ],
+      "lightgbm": [
+        -0.00105,
+        -0.000688
+      ]
+    },
+    "development": {
+      "fixed": {
+        "mae": 5.58165,
+        "wape": 0.645201,
+        "top10_share": 0.377307,
+        "covered": 0.964103,
+        "mean_width": 18.5844
+      },
+      "recent": {
+        "mae": 3.28557,
+        "wape": 0.37979,
+        "top10_share": 0.403349,
+        "covered": 0.958764,
+        "mean_width": 11.8489
+      },
+      "last_week": {
+        "mae": 2.46476,
+        "wape": 0.28491,
+        "top10_share": 0.416746,
+        "covered": 0.957373,
+        "mean_width": 10.0709
+      },
+      "four_weeks": {
+        "mae": 2.14872,
+        "wape": 0.248378,
+        "top10_share": 0.42258,
+        "covered": 0.967095,
+        "mean_width": 8.582
+      },
+      "trend": {
+        "mae": 1.95039,
+        "wape": 0.225452,
+        "top10_share": 0.423261,
+        "covered": 0.96983,
+        "mean_width": 8.0603
+      },
+      "lightgbm": {
+        "mae": 2.16241,
+        "wape": 0.249961,
+        "top10_share": 0.424451,
+        "covered": 0.973662,
+        "mean_width": 8.0769
+      }
+    },
+    "confirmation": {
+      "fixed": {
+        "mae": 6.18806,
+        "wape": 0.646504,
+        "top10_share": 0.381109,
+        "covered": 0.968226,
+        "mean_width": 21.6095
+      },
+      "recent": {
+        "mae": 3.72902,
+        "wape": 0.389593,
+        "top10_share": 0.401108,
+        "covered": 0.960957,
+        "mean_width": 13.4187
+      },
+      "last_week": {
+        "mae": 3.01224,
+        "wape": 0.314707,
+        "top10_share": 0.412907,
+        "covered": 0.953331,
+        "mean_width": 10.8895
+      },
+      "four_weeks": {
+        "mae": 2.49381,
+        "wape": 0.260543,
+        "top10_share": 0.420168,
+        "covered": 0.963628,
+        "mean_width": 9.6767
+      },
+      "trend": {
+        "mae": 2.15047,
+        "wape": 0.224672,
+        "top10_share": 0.421214,
+        "covered": 0.968655,
+        "mean_width": 8.7359
+      },
+      "lightgbm": {
+        "mae": 2.39689,
+        "wape": 0.250417,
+        "top10_share": 0.422326,
+        "covered": 0.975694,
+        "mean_width": 9.5614
+      }
+    },
+    "confirmation_lift_interval": {
+      "fixed": [
+        0.036768,
+        0.043039
+      ],
+      "recent": [
+        0.016926,
+        0.022678
+      ],
+      "last_week": [
+        0.005619,
+        0.011554
+      ],
+      "four_weeks": [
+        -0.000367,
+        0.003031
+      ],
+      "lightgbm": [
+        -0.00143,
+        -0.000831
+      ]
+    },
+    "months": {
+      "2024-01": {
+        "fixed": {
+          "mae": 5.11062,
+          "wape": 0.677328,
+          "top10_share": 0.394512,
+          "covered": 0.980798,
+          "mean_width": 18.7681
+        },
+        "recent": {
+          "mae": 2.73886,
+          "wape": 0.36299,
+          "top10_share": 0.425538,
+          "covered": 0.970456,
+          "mean_width": 11.4176
+        },
+        "last_week": {
+          "mae": 2.40232,
+          "wape": 0.318388,
+          "top10_share": 0.427663,
+          "covered": 0.96149,
+          "mean_width": 10.387
+        },
+        "four_weeks": {
+          "mae": 2.38294,
+          "wape": 0.31582,
+          "top10_share": 0.433432,
+          "covered": 0.975319,
+          "mean_width": 10.0241
+        },
+        "trend": {
+          "mae": 1.89976,
+          "wape": 0.251781,
+          "top10_share": 0.43898,
+          "covered": 0.974708,
+          "mean_width": 7.9348
+        },
+        "lightgbm": {
+          "mae": 2.1031,
+          "wape": 0.278731,
+          "top10_share": 0.439976,
+          "covered": 0.98105,
+          "mean_width": 8.1333
+        }
+      },
+      "2024-02": {
+        "fixed": {
+          "mae": 5.30259,
+          "wape": 0.647817,
+          "top10_share": 0.378068,
+          "covered": 0.959063,
+          "mean_width": 16.2776
+        },
+        "recent": {
+          "mae": 3.00294,
+          "wape": 0.366869,
+          "top10_share": 0.416611,
+          "covered": 0.958064,
+          "mean_width": 10.5936
+        },
+        "last_week": {
+          "mae": 2.20386,
+          "wape": 0.269246,
+          "top10_share": 0.426551,
+          "covered": 0.965289,
+          "mean_width": 10.7551
+        },
+        "four_weeks": {
+          "mae": 1.81787,
+          "wape": 0.222089,
+          "top10_share": 0.432827,
+          "covered": 0.979476,
+          "mean_width": 9.6409
+        },
+        "trend": {
+          "mae": 1.78209,
+          "wape": 0.217718,
+          "top10_share": 0.4324,
+          "covered": 0.975883,
+          "mean_width": 8.0913
+        },
+        "lightgbm": {
+          "mae": 1.98671,
+          "wape": 0.242716,
+          "top10_share": 0.432888,
+          "covered": 0.978268,
+          "mean_width": 7.8755
+        }
+      },
+      "2024-03": {
+        "fixed": {
+          "mae": 5.81431,
+          "wape": 0.634477,
+          "top10_share": 0.36713,
+          "covered": 0.953673,
+          "mean_width": 18.0228
+        },
+        "recent": {
+          "mae": 3.42017,
+          "wape": 0.373221,
+          "top10_share": 0.401372,
+          "covered": 0.948782,
+          "mean_width": 11.7001
+        },
+        "last_week": {
+          "mae": 2.3752,
+          "wape": 0.25919,
+          "top10_share": 0.413863,
+          "covered": 0.9512,
+          "mean_width": 9.5752
+        },
+        "four_weeks": {
+          "mae": 2.01241,
+          "wape": 0.219601,
+          "top10_share": 0.419329,
+          "covered": 0.963405,
+          "mean_width": 7.7741
+        },
+        "trend": {
+          "mae": 1.94044,
+          "wape": 0.211747,
+          "top10_share": 0.418934,
+          "covered": 0.96665,
+          "mean_width": 7.9077
+        },
+        "lightgbm": {
+          "mae": 2.09214,
+          "wape": 0.228302,
+          "top10_share": 0.420402,
+          "covered": 0.97423,
+          "mean_width": 8.0489
+        }
+      },
+      "2024-04": {
+        "fixed": {
+          "mae": 5.85845,
+          "wape": 0.633085,
+          "top10_share": 0.376063,
+          "covered": 0.975227,
+          "mean_width": 21.0114
+        },
+        "recent": {
+          "mae": 3.48585,
+          "wape": 0.376693,
+          "top10_share": 0.402744,
+          "covered": 0.96017,
+          "mean_width": 12.6035
+        },
+        "last_week": {
+          "mae": 2.42169,
+          "wape": 0.261696,
+          "top10_share": 0.416316,
+          "covered": 0.958493,
+          "mean_width": 9.6108
+        },
+        "four_weeks": {
+          "mae": 2.00725,
+          "wape": 0.21691,
+          "top10_share": 0.421919,
+          "covered": 0.971894,
+          "mean_width": 8.468
+        },
+        "trend": {
+          "mae": 1.97212,
+          "wape": 0.213114,
+          "top10_share": 0.421418,
+          "covered": 0.970206,
+          "mean_width": 8.1513
+        },
+        "lightgbm": {
+          "mae": 2.16981,
+          "wape": 0.234477,
+          "top10_share": 0.422808,
+          "covered": 0.976651,
+          "mean_width": 8.3621
+        }
+      },
+      "2024-05": {
+        "fixed": {
+          "mae": 5.99736,
+          "wape": 0.632624,
+          "top10_share": 0.380639,
+          "covered": 0.965042,
+          "mean_width": 19.924
+        },
+        "recent": {
+          "mae": 3.67985,
+          "wape": 0.388164,
+          "top10_share": 0.400207,
+          "covered": 0.955775,
+          "mean_width": 12.7241
+        },
+        "last_week": {
+          "mae": 2.56154,
+          "wape": 0.270201,
+          "top10_share": 0.41685,
+          "covered": 0.955335,
+          "mean_width": 9.8432
+        },
+        "four_weeks": {
+          "mae": 2.19438,
+          "wape": 0.231471,
+          "top10_share": 0.421818,
+          "covered": 0.964265,
+          "mean_width": 8.2131
+        },
+        "trend": {
+          "mae": 2.03508,
+          "wape": 0.214668,
+          "top10_share": 0.42145,
+          "covered": 0.968485,
+          "mean_width": 8.2884
+        },
+        "lightgbm": {
+          "mae": 2.22264,
+          "wape": 0.234452,
+          "top10_share": 0.423119,
+          "covered": 0.973211,
+          "mean_width": 8.2211
+        }
+      },
+      "2024-06": {
+        "fixed": {
+          "mae": 5.83875,
+          "wape": 0.627187,
+          "top10_share": 0.368773,
+          "covered": 0.970953,
+          "mean_width": 20.27
+        },
+        "recent": {
+          "mae": 3.54976,
+          "wape": 0.381308,
+          "top10_share": 0.396473,
+          "covered": 0.962233,
+          "mean_width": 13.224
+        },
+        "last_week": {
+          "mae": 2.60593,
+          "wape": 0.279923,
+          "top10_share": 0.410592,
+          "covered": 0.955806,
+          "mean_width": 10.0946
+        },
+        "four_weeks": {
+          "mae": 2.05681,
+          "wape": 0.220938,
+          "top10_share": 0.416918,
+          "covered": 0.972981,
+          "mean_width": 9.0027
+        },
+        "trend": {
+          "mae": 2.01299,
+          "wape": 0.216231,
+          "top10_share": 0.417449,
+          "covered": 0.971077,
+          "mean_width": 8.5404
+        },
+        "lightgbm": {
+          "mae": 2.19456,
+          "wape": 0.235735,
+          "top10_share": 0.418193,
+          "covered": 0.978189,
+          "mean_width": 8.7811
+        }
+      },
+      "2024-07": {
+        "fixed": {
+          "mae": 5.31136,
+          "wape": 0.678072,
+          "top10_share": 0.388897,
+          "covered": 0.978077,
+          "mean_width": 19.8555
+        },
+        "recent": {
+          "mae": 2.98735,
+          "wape": 0.381378,
+          "top10_share": 0.406123,
+          "covered": 0.969145,
+          "mean_width": 11.8802
+        },
+        "last_week": {
+          "mae": 2.77773,
+          "wape": 0.354617,
+          "top10_share": 0.420413,
+          "covered": 0.957636,
+          "mean_width": 10.032
+        },
+        "four_weeks": {
+          "mae": 2.24993,
+          "wape": 0.287236,
+          "top10_share": 0.429035,
+          "covered": 0.964406,
+          "mean_width": 7.7762
+        },
+        "trend": {
+          "mae": 1.90041,
+          "wape": 0.242615,
+          "top10_share": 0.428849,
+          "covered": 0.970706,
+          "mean_width": 7.6747
+        },
+        "lightgbm": {
+          "mae": 2.1201,
+          "wape": 0.270661,
+          "top10_share": 0.430848,
+          "covered": 0.976014,
+          "mean_width": 7.9371
+        }
+      },
+      "2024-08": {
+        "fixed": {
+          "mae": 4.81918,
+          "wape": 0.635252,
+          "top10_share": 0.380921,
+          "covered": 0.96385,
+          "mean_width": 16.7795
+        },
+        "recent": {
+          "mae": 2.93179,
+          "wape": 0.386461,
+          "top10_share": 0.397853,
+          "covered": 0.961601,
+          "mean_width": 10.7379
+        },
+        "last_week": {
+          "mae": 2.13198,
+          "wape": 0.281032,
+          "top10_share": 0.418432,
+          "covered": 0.969986,
+          "mean_width": 11.1182
+        },
+        "four_weeks": {
+          "mae": 1.91048,
+          "wape": 0.251834,
+          "top10_share": 0.423785,
+          "covered": 0.976643,
+          "mean_width": 8.7955
+        },
+        "trend": {
+          "mae": 1.83375,
+          "wape": 0.241721,
+          "top10_share": 0.422852,
+          "covered": 0.972239,
+          "mean_width": 7.8336
+        },
+        "lightgbm": {
+          "mae": 1.92859,
+          "wape": 0.254221,
+          "top10_share": 0.423861,
+          "covered": 0.978733,
+          "mean_width": 7.7122
+        }
+      },
+      "2024-09": {
+        "fixed": {
+          "mae": 6.21435,
+          "wape": 0.649841,
+          "top10_share": 0.366241,
+          "covered": 0.927965,
+          "mean_width": 16.0951
+        },
+        "recent": {
+          "mae": 3.79332,
+          "wape": 0.396672,
+          "top10_share": 0.389585,
+          "covered": 0.941813,
+          "mean_width": 11.7337
+        },
+        "last_week": {
+          "mae": 2.70874,
+          "wape": 0.283256,
+          "top10_share": 0.405222,
+          "covered": 0.940433,
+          "mean_width": 9.1617
+        },
+        "four_weeks": {
+          "mae": 2.70007,
+          "wape": 0.282349,
+          "top10_share": 0.410144,
+          "covered": 0.934847,
+          "mean_width": 7.5219
+        },
+        "trend": {
+          "mae": 2.17676,
+          "wape": 0.227626,
+          "top10_share": 0.413399,
+          "covered": 0.958351,
+          "mean_width": 8.143
+        },
+        "lightgbm": {
+          "mae": 2.65926,
+          "wape": 0.278082,
+          "top10_share": 0.414215,
+          "covered": 0.945577,
+          "mean_width": 7.6009
+        }
+      },
+      "2024-10": {
+        "fixed": {
+          "mae": 6.19279,
+          "wape": 0.634167,
+          "top10_share": 0.381608,
+          "covered": 0.980695,
+          "mean_width": 23.6464
+        },
+        "recent": {
+          "mae": 3.82481,
+          "wape": 0.391676,
+          "top10_share": 0.401125,
+          "covered": 0.961442,
+          "mean_width": 13.7075
+        },
+        "last_week": {
+          "mae": 2.47976,
+          "wape": 0.253937,
+          "top10_share": 0.419474,
+          "covered": 0.96601,
+          "mean_width": 11.4673
+        },
+        "four_weeks": {
+          "mae": 2.01893,
+          "wape": 0.206746,
+          "top10_share": 0.425622,
+          "covered": 0.982768,
+          "mean_width": 11.6859
+        },
+        "trend": {
+          "mae": 2.01367,
+          "wape": 0.206208,
+          "top10_share": 0.425519,
+          "covered": 0.975515,
+          "mean_width": 9.1887
+        },
+        "lightgbm": {
+          "mae": 2.26878,
+          "wape": 0.232332,
+          "top10_share": 0.426245,
+          "covered": 0.988736,
+          "mean_width": 11.4647
+        }
+      },
+      "2024-11": {
+        "fixed": {
+          "mae": 6.11089,
+          "wape": 0.637141,
+          "top10_share": 0.379314,
+          "covered": 0.955077,
+          "mean_width": 20.4867
+        },
+        "recent": {
+          "mae": 3.68967,
+          "wape": 0.384697,
+          "top10_share": 0.40135,
+          "covered": 0.958018,
+          "mean_width": 13.4549
+        },
+        "last_week": {
+          "mae": 2.95954,
+          "wape": 0.308571,
+          "top10_share": 0.413586,
+          "covered": 0.947274,
+          "mean_width": 10.297
+        },
+        "four_weeks": {
+          "mae": 2.48165,
+          "wape": 0.258745,
+          "top10_share": 0.419195,
+          "covered": 0.954502,
+          "mean_width": 8.2055
+        },
+        "trend": {
+          "mae": 2.16746,
+          "wape": 0.225987,
+          "top10_share": 0.419969,
+          "covered": 0.963102,
+          "mean_width": 8.3326
+        },
+        "lightgbm": {
+          "mae": 2.38212,
+          "wape": 0.248368,
+          "top10_share": 0.421384,
+          "covered": 0.967966,
+          "mean_width": 8.4089
+        }
+      },
+      "2024-12": {
+        "fixed": {
+          "mae": 6.2573,
+          "wape": 0.668615,
+          "top10_share": 0.38235,
+          "covered": 0.968324,
+          "mean_width": 20.6426
+        },
+        "recent": {
+          "mae": 3.67065,
+          "wape": 0.392223,
+          "top10_share": 0.400854,
+          "covered": 0.963289,
+          "mean_width": 13.0943
+        },
+        "last_week": {
+          "mae": 3.59687,
+          "wape": 0.384338,
+          "top10_share": 0.405367,
+          "covered": 0.946419,
+          "mean_width": 10.8779
+        },
+        "four_weeks": {
+          "mae": 2.98179,
+          "wape": 0.318615,
+          "top10_share": 0.415416,
+          "covered": 0.953177,
+          "mean_width": 9.0715
+        },
+        "trend": {
+          "mae": 2.27139,
+          "wape": 0.242706,
+          "top10_share": 0.417931,
+          "covered": 0.967097,
+          "mean_width": 8.6685
+        },
+        "lightgbm": {
+          "mae": 2.53954,
+          "wape": 0.271359,
+          "top10_share": 0.41915,
+          "covered": 0.97002,
+          "mean_width": 8.7572
+        }
+      },
+      "2025-01": {
+        "fixed": {
+          "mae": 6.06954,
+          "wape": 0.685472,
+          "top10_share": 0.373595,
+          "covered": 0.947711,
+          "mean_width": 20.4221
+        },
+        "recent": {
+          "mae": 3.28053,
+          "wape": 0.370492,
+          "top10_share": 0.41466,
+          "covered": 0.958785,
+          "mean_width": 13.2136
+        },
+        "last_week": {
+          "mae": 2.93793,
+          "wape": 0.331799,
+          "top10_share": 0.413344,
+          "covered": 0.950664,
+          "mean_width": 13.1073
+        },
+        "four_weeks": {
+          "mae": 3.06691,
+          "wape": 0.346366,
+          "top10_share": 0.419647,
+          "covered": 0.952268,
+          "mean_width": 11.0187
+        },
+        "trend": {
+          "mae": 2.28787,
+          "wape": 0.258384,
+          "top10_share": 0.425418,
+          "covered": 0.96351,
+          "mean_width": 9.059
+        },
+        "lightgbm": {
+          "mae": 2.46004,
+          "wape": 0.277828,
+          "top10_share": 0.42586,
+          "covered": 0.969262,
+          "mean_width": 9.2838
+        }
+      },
+      "2025-02": {
+        "fixed": {
+          "mae": 6.64383,
+          "wape": 0.658215,
+          "top10_share": 0.343704,
+          "covered": 0.933626,
+          "mean_width": 19.4106
+        },
+        "recent": {
+          "mae": 3.75382,
+          "wape": 0.371897,
+          "top10_share": 0.391665,
+          "covered": 0.938002,
+          "mean_width": 12.8536
+        },
+        "last_week": {
+          "mae": 2.75391,
+          "wape": 0.272835,
+          "top10_share": 0.396934,
+          "covered": 0.953647,
+          "mean_width": 13.7669
+        },
+        "four_weeks": {
+          "mae": 2.28723,
+          "wape": 0.2266,
+          "top10_share": 0.402209,
+          "covered": 0.966561,
+          "mean_width": 12.7418
+        },
+        "trend": {
+          "mae": 2.237,
+          "wape": 0.221623,
+          "top10_share": 0.402556,
+          "covered": 0.962032,
+          "mean_width": 9.8872
+        },
+        "lightgbm": {
+          "mae": 2.40212,
+          "wape": 0.237982,
+          "top10_share": 0.402553,
+          "covered": 0.969525,
+          "mean_width": 9.7827
+        }
+      },
+      "2025-03": {
+        "fixed": {
+          "mae": 6.79849,
+          "wape": 0.641438,
+          "top10_share": 0.343103,
+          "covered": 0.95969,
+          "mean_width": 23.9202
+        },
+        "recent": {
+          "mae": 4.00046,
+          "wape": 0.377444,
+          "top10_share": 0.379062,
+          "covered": 0.943958,
+          "mean_width": 14.1471
+        },
+        "last_week": {
+          "mae": 2.85008,
+          "wape": 0.268905,
+          "top10_share": 0.38948,
+          "covered": 0.946058,
+          "mean_width": 11.4483
+        },
+        "four_weeks": {
+          "mae": 2.36383,
+          "wape": 0.223027,
+          "top10_share": 0.394036,
+          "covered": 0.961993,
+          "mean_width": 9.7717
+        },
+        "trend": {
+          "mae": 2.3574,
+          "wape": 0.222421,
+          "top10_share": 0.393954,
+          "covered": 0.959487,
+          "mean_width": 9.57
+        },
+        "lightgbm": {
+          "mae": 2.4689,
+          "wape": 0.232941,
+          "top10_share": 0.395006,
+          "covered": 0.973084,
+          "mean_width": 9.8826
+        }
+      },
+      "2025-04": {
+        "fixed": {
+          "mae": 6.70931,
+          "wape": 0.641025,
+          "top10_share": 0.355894,
+          "covered": 0.972025,
+          "mean_width": 23.8593
+        },
+        "recent": {
+          "mae": 3.98391,
+          "wape": 0.380633,
+          "top10_share": 0.386697,
+          "covered": 0.954663,
+          "mean_width": 14.293
+        },
+        "last_week": {
+          "mae": 2.85489,
+          "wape": 0.272764,
+          "top10_share": 0.398985,
+          "covered": 0.954905,
+          "mean_width": 11.069
+        },
+        "four_weeks": {
+          "mae": 2.36408,
+          "wape": 0.225871,
+          "top10_share": 0.404031,
+          "covered": 0.966708,
+          "mean_width": 9.4142
+        },
+        "trend": {
+          "mae": 2.31432,
+          "wape": 0.221116,
+          "top10_share": 0.403039,
+          "covered": 0.965799,
+          "mean_width": 9.5009
+        },
+        "lightgbm": {
+          "mae": 2.46252,
+          "wape": 0.235276,
+          "top10_share": 0.404716,
+          "covered": 0.972916,
+          "mean_width": 9.4213
+        }
+      },
+      "2025-05": {
+        "fixed": {
+          "mae": 7.18327,
+          "wape": 0.61355,
+          "top10_share": 0.339313,
+          "covered": 0.914755,
+          "mean_width": 21.9962
+        },
+        "recent": {
+          "mae": 4.56387,
+          "wape": 0.389818,
+          "top10_share": 0.364268,
+          "covered": 0.935641,
+          "mean_width": 15.2329
+        },
+        "last_week": {
+          "mae": 3.35497,
+          "wape": 0.286561,
+          "top10_share": 0.376073,
+          "covered": 0.937021,
+          "mean_width": 12.336
+        },
+        "four_weeks": {
+          "mae": 2.90236,
+          "wape": 0.247901,
+          "top10_share": 0.380573,
+          "covered": 0.93877,
+          "mean_width": 9.8395
+        },
+        "trend": {
+          "mae": 2.63055,
+          "wape": 0.224685,
+          "top10_share": 0.381496,
+          "covered": 0.952672,
+          "mean_width": 10.0826
+        },
+        "lightgbm": {
+          "mae": 2.7565,
+          "wape": 0.235443,
+          "top10_share": 0.382874,
+          "covered": 0.955396,
+          "mean_width": 9.6581
+        }
+      },
+      "2025-06": {
+        "fixed": {
+          "mae": 6.87279,
+          "wape": 0.603361,
+          "top10_share": 0.332841,
+          "covered": 0.970327,
+          "mean_width": 25.8251
+        },
+        "recent": {
+          "mae": 4.33635,
+          "wape": 0.380687,
+          "top10_share": 0.360676,
+          "covered": 0.953818,
+          "mean_width": 16.3948
+        },
+        "last_week": {
+          "mae": 3.28372,
+          "wape": 0.288277,
+          "top10_share": 0.372543,
+          "covered": 0.948832,
+          "mean_width": 13.2667
+        },
+        "four_weeks": {
+          "mae": 2.6226,
+          "wape": 0.230238,
+          "top10_share": 0.37708,
+          "covered": 0.971291,
+          "mean_width": 12.3377
+        },
+        "trend": {
+          "mae": 2.50309,
+          "wape": 0.219746,
+          "top10_share": 0.378001,
+          "covered": 0.966273,
+          "mean_width": 10.9756
+        },
+        "lightgbm": {
+          "mae": 2.66686,
+          "wape": 0.234123,
+          "top10_share": 0.378832,
+          "covered": 0.978638,
+          "mean_width": 11.4919
+        }
+      },
+      "2025-07": {
+        "fixed": {
+          "mae": 6.39029,
+          "wape": 0.642724,
+          "top10_share": 0.340552,
+          "covered": 0.969747,
+          "mean_width": 24.0722
+        },
+        "recent": {
+          "mae": 3.81385,
+          "wape": 0.38359,
+          "top10_share": 0.364201,
+          "covered": 0.959443,
+          "mean_width": 14.7555
+        },
+        "last_week": {
+          "mae": 3.34724,
+          "wape": 0.33666,
+          "top10_share": 0.373827,
+          "covered": 0.952822,
+          "mean_width": 12.6268
+        },
+        "four_weeks": {
+          "mae": 2.82005,
+          "wape": 0.283636,
+          "top10_share": 0.379978,
+          "covered": 0.958909,
+          "mean_width": 10.1765
+        },
+        "trend": {
+          "mae": 2.42159,
+          "wape": 0.243559,
+          "top10_share": 0.380401,
+          "covered": 0.963053,
+          "mean_width": 9.7234
+        },
+        "lightgbm": {
+          "mae": 2.55029,
+          "wape": 0.256503,
+          "top10_share": 0.381638,
+          "covered": 0.971917,
+          "mean_width": 9.733
+        }
+      },
+      "2025-08": {
+        "fixed": {
+          "mae": 5.60823,
+          "wape": 0.615395,
+          "top10_share": 0.335407,
+          "covered": 0.961544,
+          "mean_width": 20.6236
+        },
+        "recent": {
+          "mae": 3.50648,
+          "wape": 0.384768,
+          "top10_share": 0.358167,
+          "covered": 0.955727,
+          "mean_width": 13.2423
+        },
+        "last_week": {
+          "mae": 2.55987,
+          "wape": 0.280897,
+          "top10_share": 0.37498,
+          "covered": 0.968291,
+          "mean_width": 13.1669
+        },
+        "four_weeks": {
+          "mae": 2.27719,
+          "wape": 0.249878,
+          "top10_share": 0.379123,
+          "covered": 0.97581,
+          "mean_width": 10.7874
+        },
+        "trend": {
+          "mae": 2.19426,
+          "wape": 0.240778,
+          "top10_share": 0.378716,
+          "covered": 0.967686,
+          "mean_width": 9.5134
+        },
+        "lightgbm": {
+          "mae": 2.21567,
+          "wape": 0.243127,
+          "top10_share": 0.379062,
+          "covered": 0.976868,
+          "mean_width": 9.1948
+        }
+      },
+      "2025-09": {
+        "fixed": {
+          "mae": 7.06943,
+          "wape": 0.630981,
+          "top10_share": 0.338074,
+          "covered": 0.919902,
+          "mean_width": 18.6806
+        },
+        "recent": {
+          "mae": 4.4118,
+          "wape": 0.393775,
+          "top10_share": 0.364137,
+          "covered": 0.936238,
+          "mean_width": 13.6889
+        },
+        "last_week": {
+          "mae": 3.23155,
+          "wape": 0.288432,
+          "top10_share": 0.373542,
+          "covered": 0.934937,
+          "mean_width": 10.3583
+        },
+        "four_weeks": {
+          "mae": 3.01637,
+          "wape": 0.269226,
+          "top10_share": 0.378818,
+          "covered": 0.935919,
+          "mean_width": 8.815
+        },
+        "trend": {
+          "mae": 2.53081,
+          "wape": 0.225887,
+          "top10_share": 0.381997,
+          "covered": 0.954683,
+          "mean_width": 9.3939
+        },
+        "lightgbm": {
+          "mae": 3.02299,
+          "wape": 0.269817,
+          "top10_share": 0.382642,
+          "covered": 0.940167,
+          "mean_width": 8.7341
+        }
+      },
+      "2025-10": {
+        "fixed": {
+          "mae": 7.05824,
+          "wape": 0.624937,
+          "top10_share": 0.344658,
+          "covered": 0.965961,
+          "mean_width": 26.4905
+        },
+        "recent": {
+          "mae": 4.43922,
+          "wape": 0.393049,
+          "top10_share": 0.375522,
+          "covered": 0.951047,
+          "mean_width": 15.5465
+        },
+        "last_week": {
+          "mae": 2.83058,
+          "wape": 0.25062,
+          "top10_share": 0.389228,
+          "covered": 0.964141,
+          "mean_width": 13.5419
+        },
+        "four_weeks": {
+          "mae": 2.35801,
+          "wape": 0.208779,
+          "top10_share": 0.39404,
+          "covered": 0.978242,
+          "mean_width": 13.0202
+        },
+        "trend": {
+          "mae": 2.38388,
+          "wape": 0.211068,
+          "top10_share": 0.394348,
+          "covered": 0.969929,
+          "mean_width": 10.496
+        },
+        "lightgbm": {
+          "mae": 2.60715,
+          "wape": 0.230837,
+          "top10_share": 0.395196,
+          "covered": 0.985068,
+          "mean_width": 12.8113
+        }
+      },
+      "2025-11": {
+        "fixed": {
+          "mae": 6.78316,
+          "wape": 0.615849,
+          "top10_share": 0.348295,
+          "covered": 0.945438,
+          "mean_width": 23.3612
+        },
+        "recent": {
+          "mae": 4.28803,
+          "wape": 0.389314,
+          "top10_share": 0.374111,
+          "covered": 0.948813,
+          "mean_width": 15.5099
+        },
+        "last_week": {
+          "mae": 3.39701,
+          "wape": 0.308417,
+          "top10_share": 0.379026,
+          "covered": 0.93525,
+          "mean_width": 11.2958
+        },
+        "four_weeks": {
+          "mae": 2.88777,
+          "wape": 0.262183,
+          "top10_share": 0.385777,
+          "covered": 0.943128,
+          "mean_width": 9.265
+        },
+        "trend": {
+          "mae": 2.53095,
+          "wape": 0.229787,
+          "top10_share": 0.388277,
+          "covered": 0.956951,
+          "mean_width": 9.695
+        },
+        "lightgbm": {
+          "mae": 2.71924,
+          "wape": 0.246881,
+          "top10_share": 0.389016,
+          "covered": 0.958901,
+          "mean_width": 9.5131
+        }
+      },
+      "2025-12": {
+        "fixed": {
+          "mae": 6.98557,
+          "wape": 0.636047,
+          "top10_share": 0.337071,
+          "covered": 0.954328,
+          "mean_width": 23.2395
+        },
+        "recent": {
+          "mae": 4.32409,
+          "wape": 0.393715,
+          "top10_share": 0.361931,
+          "covered": 0.94805,
+          "mean_width": 15.3017
+        },
+        "last_week": {
+          "mae": 4.24881,
+          "wape": 0.386861,
+          "top10_share": 0.362713,
+          "covered": 0.93222,
+          "mean_width": 13.3354
+        },
+        "four_weeks": {
+          "mae": 3.60215,
+          "wape": 0.327981,
+          "top10_share": 0.371546,
+          "covered": 0.93944,
+          "mean_width": 11.0645
+        },
+        "trend": {
+          "mae": 2.69973,
+          "wape": 0.245814,
+          "top10_share": 0.373889,
+          "covered": 0.956434,
+          "mean_width": 10.2776
+        },
+        "lightgbm": {
+          "mae": 2.84142,
+          "wape": 0.258715,
+          "top10_share": 0.374875,
+          "covered": 0.965805,
+          "mean_width": 10.4511
+        }
+      }
+    }
+  },
+  "60": {
+    "origins": 69884,
+    "days": 731,
+    "chosen": "trend",
+    "annual": {
+      "fixed": {
+        "mae": 11.17138,
+        "wape": 0.628677,
+        "top10_share": 0.378515,
+        "covered": 0.955708,
+        "mean_width": 37.3314
+      },
+      "recent": {
+        "mae": 6.98159,
+        "wape": 0.392894,
+        "top10_share": 0.398671,
+        "covered": 0.944759,
+        "mean_width": 25.1372
+      },
+      "last_week": {
+        "mae": 4.45717,
+        "wape": 0.25083,
+        "top10_share": 0.417466,
+        "covered": 0.948923,
+        "mean_width": 17.5145
+      },
+      "four_weeks": {
+        "mae": 3.88146,
+        "wape": 0.218432,
+        "top10_share": 0.42184,
+        "covered": 0.958347,
+        "mean_width": 15.2088
+      },
+      "trend": {
+        "mae": 3.51857,
+        "wape": 0.19801,
+        "top10_share": 0.421827,
+        "covered": 0.959968,
+        "mean_width": 14.5982
+      },
+      "lightgbm": {
+        "mae": 3.89749,
+        "wape": 0.219334,
+        "top10_share": 0.423198,
+        "covered": 0.969562,
+        "mean_width": 14.5575
+      }
+    },
+    "holidays": {
+      "fixed": {
+        "mae": 10.045,
+        "wape": 0.79492,
+        "top10_share": 0.399355,
+        "covered": 0.969052,
+        "mean_width": 37.8085
+      },
+      "recent": {
+        "mae": 4.91193,
+        "wape": 0.38871,
+        "top10_share": 0.409837,
+        "covered": 0.961538,
+        "mean_width": 22.0679
+      },
+      "last_week": {
+        "mae": 7.74537,
+        "wape": 0.612937,
+        "top10_share": 0.409527,
+        "covered": 0.904313,
+        "mean_width": 16.8179
+      },
+      "four_weeks": {
+        "mae": 7.59017,
+        "wape": 0.600654,
+        "top10_share": 0.412676,
+        "covered": 0.900676,
+        "mean_width": 15.0861
+      },
+      "trend": {
+        "mae": 4.71167,
+        "wape": 0.372862,
+        "top10_share": 0.426422,
+        "covered": 0.93512,
+        "mean_width": 13.6605
+      },
+      "lightgbm": {
+        "mae": 4.94917,
+        "wape": 0.391657,
+        "top10_share": 0.426966,
+        "covered": 0.939185,
+        "mean_width": 13.4389
+      }
+    },
+    "year2025": {
+      "fixed": {
+        "mae": 12.95223,
+        "wape": 0.613658,
+        "top10_share": 0.34411,
+        "covered": 0.941585,
+        "mean_width": 44.0253
+      },
+      "recent": {
+        "mae": 8.29795,
+        "wape": 0.393145,
+        "top10_share": 0.370139,
+        "covered": 0.934117,
+        "mean_width": 29.9477
+      },
+      "last_week": {
+        "mae": 5.33099,
+        "wape": 0.252575,
+        "top10_share": 0.384216,
+        "covered": 0.939936,
+        "mean_width": 21.2982
+      },
+      "four_weeks": {
+        "mae": 4.68707,
+        "wape": 0.222066,
+        "top10_share": 0.388141,
+        "covered": 0.947815,
+        "mean_width": 18.4201
+      },
+      "trend": {
+        "mae": 4.23853,
+        "wape": 0.200816,
+        "top10_share": 0.388628,
+        "covered": 0.950401,
+        "mean_width": 17.5111
+      },
+      "lightgbm": {
+        "mae": 4.55445,
+        "wape": 0.215784,
+        "top10_share": 0.389762,
+        "covered": 0.961143,
+        "mean_width": 17.3711
+      }
+    },
+    "holidays2025": {
+      "fixed": {
+        "mae": 11.54689,
+        "wape": 0.727204,
+        "top10_share": 0.345998,
+        "covered": 0.93746,
+        "mean_width": 43.6571
+      },
+      "recent": {
+        "mae": 6.09528,
+        "wape": 0.38387,
+        "top10_share": 0.367418,
+        "covered": 0.9489,
+        "mean_width": 27.2754
+      },
+      "last_week": {
+        "mae": 9.15033,
+        "wape": 0.576272,
+        "top10_share": 0.362724,
+        "covered": 0.868332,
+        "mean_width": 20.6878
+      },
+      "four_weeks": {
+        "mae": 9.04105,
+        "wape": 0.56939,
+        "top10_share": 0.365634,
+        "covered": 0.858156,
+        "mean_width": 18.2754
+      },
+      "trend": {
+        "mae": 5.75887,
+        "wape": 0.362684,
+        "top10_share": 0.378607,
+        "covered": 0.914492,
+        "mean_width": 16.8791
+      },
+      "lightgbm": {
+        "mae": 5.75456,
+        "wape": 0.362412,
+        "top10_share": 0.379473,
+        "covered": 0.911629,
+        "mean_width": 16.0475
+      }
+    },
+    "origins2025": 34894,
+    "year2025_lift_interval": {
+      "fixed": [
+        0.042678,
+        0.046467
+      ],
+      "recent": [
+        0.017536,
+        0.019412
+      ],
+      "last_week": [
+        0.003281,
+        0.005661
+      ],
+      "four_weeks": [
+        -0.000153,
+        0.001169
+      ],
+      "lightgbm": [
+        -0.001322,
+        -0.00094
+      ]
+    },
+    "development": {
+      "fixed": {
+        "mae": 10.8721,
+        "wape": 0.628232,
+        "top10_share": 0.377412,
+        "covered": 0.954194,
+        "mean_width": 35.8601
+      },
+      "recent": {
+        "mae": 6.75402,
+        "wape": 0.390273,
+        "top10_share": 0.399183,
+        "covered": 0.943796,
+        "mean_width": 24.3583
+      },
+      "last_week": {
+        "mae": 4.18341,
+        "wape": 0.241733,
+        "top10_share": 0.418477,
+        "covered": 0.950949,
+        "mean_width": 17.21
+      },
+      "four_weeks": {
+        "mae": 3.71701,
+        "wape": 0.214783,
+        "top10_share": 0.422362,
+        "covered": 0.959527,
+        "mean_width": 14.7389
+      },
+      "trend": {
+        "mae": 3.42647,
+        "wape": 0.197995,
+        "top10_share": 0.422297,
+        "covered": 0.960318,
+        "mean_width": 14.3165
+      },
+      "lightgbm": {
+        "mae": 3.77724,
+        "wape": 0.218263,
+        "top10_share": 0.423605,
+        "covered": 0.969541,
+        "mean_width": 13.8477
+      }
+    },
+    "confirmation": {
+      "fixed": {
+        "mae": 12.06036,
+        "wape": 0.62984,
+        "top10_share": 0.381373,
+        "covered": 0.960757,
+        "mean_width": 41.8396
+      },
+      "recent": {
+        "mae": 7.6599,
+        "wape": 0.40003,
+        "top10_share": 0.397079,
+        "covered": 0.947811,
+        "mean_width": 27.4765
+      },
+      "last_week": {
+        "mae": 5.26742,
+        "wape": 0.275086,
+        "top10_share": 0.41445,
+        "covered": 0.943213,
+        "mean_width": 18.4748
+      },
+      "four_weeks": {
+        "mae": 4.36865,
+        "wape": 0.228148,
+        "top10_share": 0.420043,
+        "covered": 0.955099,
+        "mean_width": 16.655
+      },
+      "trend": {
+        "mae": 3.79433,
+        "wape": 0.198155,
+        "top10_share": 0.420118,
+        "covered": 0.959012,
+        "mean_width": 15.4455
+      },
+      "lightgbm": {
+        "mae": 4.25048,
+        "wape": 0.221977,
+        "top10_share": 0.421681,
+        "covered": 0.969978,
+        "mean_width": 16.6969
+      }
+    },
+    "confirmation_lift_interval": {
+      "fixed": [
+        0.035456,
+        0.041599
+      ],
+      "recent": [
+        0.019743,
+        0.025662
+      ],
+      "last_week": [
+        0.003046,
+        0.008792
+      ],
+      "four_weeks": [
+        -0.001227,
+        0.001957
+      ],
+      "lightgbm": [
+        -0.001905,
+        -0.00122
+      ]
+    },
+    "months": {
+      "2024-01": {
+        "fixed": {
+          "mae": 9.93549,
+          "wape": 0.658461,
+          "top10_share": 0.394597,
+          "covered": 0.975053,
+          "mean_width": 36.2624
+        },
+        "recent": {
+          "mae": 5.61204,
+          "wape": 0.371931,
+          "top10_share": 0.42135,
+          "covered": 0.955925,
+          "mean_width": 23.18
+        },
+        "last_week": {
+          "mae": 4.17194,
+          "wape": 0.27649,
+          "top10_share": 0.429768,
+          "covered": 0.958903,
+          "mean_width": 18.8175
+        },
+        "four_weeks": {
+          "mae": 4.31501,
+          "wape": 0.285971,
+          "top10_share": 0.433263,
+          "covered": 0.970165,
+          "mean_width": 18.2004
+        },
+        "trend": {
+          "mae": 3.44086,
+          "wape": 0.228038,
+          "top10_share": 0.437912,
+          "covered": 0.967116,
+          "mean_width": 14.673
+        },
+        "lightgbm": {
+          "mae": 3.75541,
+          "wape": 0.248885,
+          "top10_share": 0.438735,
+          "covered": 0.97906,
+          "mean_width": 14.5677
+        }
+      },
+      "2024-02": {
+        "fixed": {
+          "mae": 10.35234,
+          "wape": 0.632317,
+          "top10_share": 0.378108,
+          "covered": 0.95041,
+          "mean_width": 31.5095
+        },
+        "recent": {
+          "mae": 6.19859,
+          "wape": 0.378608,
+          "top10_share": 0.412205,
+          "covered": 0.945103,
+          "mean_width": 21.9844
+        },
+        "last_week": {
+          "mae": 3.69313,
+          "wape": 0.225575,
+          "top10_share": 0.428093,
+          "covered": 0.963614,
+          "mean_width": 18.8103
+        },
+        "four_weeks": {
+          "mae": 3.05749,
+          "wape": 0.18675,
+          "top10_share": 0.432514,
+          "covered": 0.975023,
+          "mean_width": 17.3549
+        },
+        "trend": {
+          "mae": 3.09837,
+          "wape": 0.189247,
+          "top10_share": 0.431469,
+          "covered": 0.96898,
+          "mean_width": 14.9662
+        },
+        "lightgbm": {
+          "mae": 3.41358,
+          "wape": 0.2085,
+          "top10_share": 0.432017,
+          "covered": 0.978124,
+          "mean_width": 13.9263
+        }
+      },
+      "2024-03": {
+        "fixed": {
+          "mae": 11.35827,
+          "wape": 0.619134,
+          "top10_share": 0.367658,
+          "covered": 0.937861,
+          "mean_width": 34.6236
+        },
+        "recent": {
+          "mae": 7.05762,
+          "wape": 0.384708,
+          "top10_share": 0.396803,
+          "covered": 0.931641,
+          "mean_width": 24.3463
+        },
+        "last_week": {
+          "mae": 3.95394,
+          "wape": 0.215527,
+          "top10_share": 0.415115,
+          "covered": 0.947337,
+          "mean_width": 16.0994
+        },
+        "four_weeks": {
+          "mae": 3.41069,
+          "wape": 0.185915,
+          "top10_share": 0.41909,
+          "covered": 0.953383,
+          "mean_width": 12.8899
+        },
+        "trend": {
+          "mae": 3.36529,
+          "wape": 0.18344,
+          "top10_share": 0.417641,
+          "covered": 0.95602,
+          "mean_width": 13.87
+        },
+        "lightgbm": {
+          "mae": 3.56677,
+          "wape": 0.194423,
+          "top10_share": 0.419541,
+          "covered": 0.971387,
+          "mean_width": 13.6204
+        }
+      },
+      "2024-04": {
+        "fixed": {
+          "mae": 11.4062,
+          "wape": 0.615994,
+          "top10_share": 0.376201,
+          "covered": 0.969709,
+          "mean_width": 40.597
+        },
+        "recent": {
+          "mae": 7.20215,
+          "wape": 0.388954,
+          "top10_share": 0.398663,
+          "covered": 0.945912,
+          "mean_width": 26.0566
+        },
+        "last_week": {
+          "mae": 4.05744,
+          "wape": 0.219123,
+          "top10_share": 0.417815,
+          "covered": 0.952335,
+          "mean_width": 15.8601
+        },
+        "four_weeks": {
+          "mae": 3.37218,
+          "wape": 0.182115,
+          "top10_share": 0.42163,
+          "covered": 0.965936,
+          "mean_width": 14.2274
+        },
+        "trend": {
+          "mae": 3.44793,
+          "wape": 0.186206,
+          "top10_share": 0.420292,
+          "covered": 0.960509,
+          "mean_width": 14.1645
+        },
+        "lightgbm": {
+          "mae": 3.73811,
+          "wape": 0.201877,
+          "top10_share": 0.422224,
+          "covered": 0.969725,
+          "mean_width": 14.119
+        }
+      },
+      "2024-05": {
+        "fixed": {
+          "mae": 11.68755,
+          "wape": 0.616364,
+          "top10_share": 0.380705,
+          "covered": 0.953644,
+          "mean_width": 38.4221
+        },
+        "recent": {
+          "mae": 7.57919,
+          "wape": 0.399702,
+          "top10_share": 0.396321,
+          "covered": 0.940812,
+          "mean_width": 26.2427
+        },
+        "last_week": {
+          "mae": 4.32443,
+          "wape": 0.228057,
+          "top10_share": 0.418206,
+          "covered": 0.947323,
+          "mean_width": 16.389
+        },
+        "four_weeks": {
+          "mae": 3.76134,
+          "wape": 0.198361,
+          "top10_share": 0.421677,
+          "covered": 0.956404,
+          "mean_width": 13.7745
+        },
+        "trend": {
+          "mae": 3.56116,
+          "wape": 0.187804,
+          "top10_share": 0.420613,
+          "covered": 0.95842,
+          "mean_width": 14.6117
+        },
+        "lightgbm": {
+          "mae": 3.8586,
+          "wape": 0.203491,
+          "top10_share": 0.422689,
+          "covered": 0.970371,
+          "mean_width": 13.8494
+        }
+      },
+      "2024-06": {
+        "fixed": {
+          "mae": 11.35875,
+          "wape": 0.61004,
+          "top10_share": 0.368851,
+          "covered": 0.962622,
+          "mean_width": 39.1027
+        },
+        "recent": {
+          "mae": 7.30779,
+          "wape": 0.392477,
+          "top10_share": 0.392385,
+          "covered": 0.949302,
+          "mean_width": 27.2273
+        },
+        "last_week": {
+          "mae": 4.43533,
+          "wape": 0.238207,
+          "top10_share": 0.412418,
+          "covered": 0.947462,
+          "mean_width": 17.0078
+        },
+        "four_weeks": {
+          "mae": 3.45618,
+          "wape": 0.18562,
+          "top10_share": 0.416606,
+          "covered": 0.968043,
+          "mean_width": 15.3743
+        },
+        "trend": {
+          "mae": 3.4969,
+          "wape": 0.187807,
+          "top10_share": 0.416578,
+          "covered": 0.96229,
+          "mean_width": 15.0613
+        },
+        "lightgbm": {
+          "mae": 3.78323,
+          "wape": 0.203185,
+          "top10_share": 0.417503,
+          "covered": 0.973851,
+          "mean_width": 15.0785
+        }
+      },
+      "2024-07": {
+        "fixed": {
+          "mae": 10.29938,
+          "wape": 0.657312,
+          "top10_share": 0.388884,
+          "covered": 0.971197,
+          "mean_width": 38.289
+        },
+        "recent": {
+          "mae": 6.09706,
+          "wape": 0.389117,
+          "top10_share": 0.402024,
+          "covered": 0.95656,
+          "mean_width": 24.1943
+        },
+        "last_week": {
+          "mae": 4.89325,
+          "wape": 0.31229,
+          "top10_share": 0.42262,
+          "covered": 0.949386,
+          "mean_width": 17.0141
+        },
+        "four_weeks": {
+          "mae": 3.92854,
+          "wape": 0.250722,
+          "top10_share": 0.428941,
+          "covered": 0.956068,
+          "mean_width": 12.827
+        },
+        "trend": {
+          "mae": 3.34074,
+          "wape": 0.213208,
+          "top10_share": 0.427918,
+          "covered": 0.960989,
+          "mean_width": 13.2969
+        },
+        "lightgbm": {
+          "mae": 3.71879,
+          "wape": 0.237335,
+          "top10_share": 0.430125,
+          "covered": 0.971106,
+          "mean_width": 13.3246
+        }
+      },
+      "2024-08": {
+        "fixed": {
+          "mae": 9.34994,
+          "wape": 0.616195,
+          "top10_share": 0.380938,
+          "covered": 0.955415,
+          "mean_width": 32.5856
+        },
+        "recent": {
+          "mae": 5.97436,
+          "wape": 0.393732,
+          "top10_share": 0.393564,
+          "covered": 0.946956,
+          "mean_width": 21.9192
+        },
+        "last_week": {
+          "mae": 3.501,
+          "wape": 0.230729,
+          "top10_share": 0.420298,
+          "covered": 0.964041,
+          "mean_width": 19.896
+        },
+        "four_weeks": {
+          "mae": 3.23442,
+          "wape": 0.21316,
+          "top10_share": 0.423625,
+          "covered": 0.972133,
+          "mean_width": 15.4485
+        },
+        "trend": {
+          "mae": 3.17738,
+          "wape": 0.209401,
+          "top10_share": 0.422205,
+          "covered": 0.9643,
+          "mean_width": 14.0173
+        },
+        "lightgbm": {
+          "mae": 3.30397,
+          "wape": 0.217744,
+          "top10_share": 0.423269,
+          "covered": 0.977752,
+          "mean_width": 13.2543
+        }
+      },
+      "2024-09": {
+        "fixed": {
+          "mae": 12.16938,
+          "wape": 0.636139,
+          "top10_share": 0.36626,
+          "covered": 0.909193,
+          "mean_width": 30.8441
+        },
+        "recent": {
+          "mae": 7.80049,
+          "wape": 0.407761,
+          "top10_share": 0.385553,
+          "covered": 0.920859,
+          "mean_width": 24.0354
+        },
+        "last_week": {
+          "mae": 4.62814,
+          "wape": 0.24193,
+          "top10_share": 0.407273,
+          "covered": 0.927038,
+          "mean_width": 14.803
+        },
+        "four_weeks": {
+          "mae": 4.90117,
+          "wape": 0.256202,
+          "top10_share": 0.409851,
+          "covered": 0.917822,
+          "mean_width": 12.5045
+        },
+        "trend": {
+          "mae": 3.90512,
+          "wape": 0.204135,
+          "top10_share": 0.412403,
+          "covered": 0.944006,
+          "mean_width": 14.2242
+        },
+        "lightgbm": {
+          "mae": 4.88418,
+          "wape": 0.255314,
+          "top10_share": 0.412519,
+          "covered": 0.932994,
+          "mean_width": 12.8593
+        }
+      },
+      "2024-10": {
+        "fixed": {
+          "mae": 12.07313,
+          "wape": 0.618052,
+          "top10_share": 0.381649,
+          "covered": 0.976007,
+          "mean_width": 45.8365
+        },
+        "recent": {
+          "mae": 7.87675,
+          "wape": 0.403229,
+          "top10_share": 0.396986,
+          "covered": 0.948422,
+          "mean_width": 28.087
+        },
+        "last_week": {
+          "mae": 4.11552,
+          "wape": 0.210683,
+          "top10_share": 0.421265,
+          "covered": 0.960299,
+          "mean_width": 19.7756
+        },
+        "four_weeks": {
+          "mae": 3.34622,
+          "wape": 0.171301,
+          "top10_share": 0.425487,
+          "covered": 0.979928,
+          "mean_width": 21.0616
+        },
+        "trend": {
+          "mae": 3.45293,
+          "wape": 0.176764,
+          "top10_share": 0.424422,
+          "covered": 0.968831,
+          "mean_width": 16.5391
+        },
+        "lightgbm": {
+          "mae": 3.88764,
+          "wape": 0.199017,
+          "top10_share": 0.425561,
+          "covered": 0.986496,
+          "mean_width": 20.8526
+        }
+      },
+      "2024-11": {
+        "fixed": {
+          "mae": 11.88757,
+          "wape": 0.619587,
+          "top10_share": 0.37998,
+          "covered": 0.94334,
+          "mean_width": 39.7871
+        },
+        "recent": {
+          "mae": 7.56797,
+          "wape": 0.394447,
+          "top10_share": 0.397148,
+          "covered": 0.943513,
+          "mean_width": 27.5922
+        },
+        "last_week": {
+          "mae": 5.13037,
+          "wape": 0.267398,
+          "top10_share": 0.414866,
+          "covered": 0.933447,
+          "mean_width": 17.1598
+        },
+        "four_weeks": {
+          "mae": 4.31926,
+          "wape": 0.225123,
+          "top10_share": 0.418805,
+          "covered": 0.941794,
+          "mean_width": 13.4643
+        },
+        "trend": {
+          "mae": 3.80126,
+          "wape": 0.198124,
+          "top10_share": 0.418985,
+          "covered": 0.950337,
+          "mean_width": 14.4143
+        },
+        "lightgbm": {
+          "mae": 4.17504,
+          "wape": 0.217606,
+          "top10_share": 0.420685,
+          "covered": 0.961601,
+          "mean_width": 14.143
+        }
+      },
+      "2024-12": {
+        "fixed": {
+          "mae": 12.21279,
+          "wape": 0.65223,
+          "top10_share": 0.382451,
+          "covered": 0.962108,
+          "mean_width": 39.7909
+        },
+        "recent": {
+          "mae": 7.53018,
+          "wape": 0.402153,
+          "top10_share": 0.397109,
+          "covered": 0.95131,
+          "mean_width": 26.753
+        },
+        "last_week": {
+          "mae": 6.55468,
+          "wape": 0.350055,
+          "top10_share": 0.406906,
+          "covered": 0.935402,
+          "mean_width": 18.4269
+        },
+        "four_weeks": {
+          "mae": 5.44213,
+          "wape": 0.290639,
+          "top10_share": 0.415557,
+          "covered": 0.942904,
+          "mean_width": 15.2839
+        },
+        "trend": {
+          "mae": 4.13037,
+          "wape": 0.220584,
+          "top10_share": 0.416723,
+          "covered": 0.957453,
+          "mean_width": 15.3342
+        },
+        "lightgbm": {
+          "mae": 4.68681,
+          "wape": 0.250301,
+          "top10_share": 0.418595,
+          "covered": 0.961411,
+          "mean_width": 14.9683
+        }
+      },
+      "2025-01": {
+        "fixed": {
+          "mae": 11.80101,
+          "wape": 0.666677,
+          "top10_share": 0.373754,
+          "covered": 0.932918,
+          "mean_width": 39.7643
+        },
+        "recent": {
+          "mae": 6.77552,
+          "wape": 0.382771,
+          "top10_share": 0.41044,
+          "covered": 0.93966,
+          "mean_width": 26.9902
+        },
+        "last_week": {
+          "mae": 5.16204,
+          "wape": 0.29162,
+          "top10_share": 0.415307,
+          "covered": 0.941228,
+          "mean_width": 24.2187
+        },
+        "four_weeks": {
+          "mae": 5.64445,
+          "wape": 0.318873,
+          "top10_share": 0.419817,
+          "covered": 0.938186,
+          "mean_width": 20.0954
+        },
+        "trend": {
+          "mae": 4.2134,
+          "wape": 0.238029,
+          "top10_share": 0.424288,
+          "covered": 0.948354,
+          "mean_width": 16.6348
+        },
+        "lightgbm": {
+          "mae": 4.51357,
+          "wape": 0.254986,
+          "top10_share": 0.424928,
+          "covered": 0.963457,
+          "mean_width": 16.9216
+        }
+      },
+      "2025-02": {
+        "fixed": {
+          "mae": 12.95412,
+          "wape": 0.642033,
+          "top10_share": 0.343906,
+          "covered": 0.913942,
+          "mean_width": 37.5209
+        },
+        "recent": {
+          "mae": 7.75043,
+          "wape": 0.384127,
+          "top10_share": 0.387639,
+          "covered": 0.915638,
+          "mean_width": 26.8612
+        },
+        "last_week": {
+          "mae": 4.59438,
+          "wape": 0.227707,
+          "top10_share": 0.398255,
+          "covered": 0.946418,
+          "mean_width": 24.6974
+        },
+        "four_weeks": {
+          "mae": 3.84856,
+          "wape": 0.190743,
+          "top10_share": 0.401863,
+          "covered": 0.959878,
+          "mean_width": 23.5835
+        },
+        "trend": {
+          "mae": 3.88707,
+          "wape": 0.192651,
+          "top10_share": 0.401725,
+          "covered": 0.949861,
+          "mean_width": 18.8417
+        },
+        "lightgbm": {
+          "mae": 4.14932,
+          "wape": 0.205649,
+          "top10_share": 0.40221,
+          "covered": 0.968966,
+          "mean_width": 17.9919
+        }
+      },
+      "2025-03": {
+        "fixed": {
+          "mae": 13.18433,
+          "wape": 0.621861,
+          "top10_share": 0.343741,
+          "covered": 0.950224,
+          "mean_width": 46.4829
+        },
+        "recent": {
+          "mae": 8.23396,
+          "wape": 0.388369,
+          "top10_share": 0.374983,
+          "covered": 0.925939,
+          "mean_width": 29.5931
+        },
+        "last_week": {
+          "mae": 4.70343,
+          "wape": 0.221845,
+          "top10_share": 0.390538,
+          "covered": 0.940581,
+          "mean_width": 19.299
+        },
+        "four_weeks": {
+          "mae": 3.91195,
+          "wape": 0.184514,
+          "top10_share": 0.393556,
+          "covered": 0.956242,
+          "mean_width": 16.6332
+        },
+        "trend": {
+          "mae": 4.06455,
+          "wape": 0.191711,
+          "top10_share": 0.392898,
+          "covered": 0.948691,
+          "mean_width": 16.997
+        },
+        "lightgbm": {
+          "mae": 4.20064,
+          "wape": 0.19813,
+          "top10_share": 0.394431,
+          "covered": 0.96587,
+          "mean_width": 16.9983
+        }
+      },
+      "2025-04": {
+        "fixed": {
+          "mae": 13.00863,
+          "wape": 0.621285,
+          "top10_share": 0.356067,
+          "covered": 0.967313,
+          "mean_width": 46.3194
+        },
+        "recent": {
+          "mae": 8.16943,
+          "wape": 0.390167,
+          "top10_share": 0.382945,
+          "covered": 0.943329,
+          "mean_width": 29.7954
+        },
+        "last_week": {
+          "mae": 4.74739,
+          "wape": 0.226733,
+          "top10_share": 0.40045,
+          "covered": 0.9478,
+          "mean_width": 18.3173
+        },
+        "four_weeks": {
+          "mae": 3.92336,
+          "wape": 0.187377,
+          "top10_share": 0.403834,
+          "covered": 0.961042,
+          "mean_width": 15.5849
+        },
+        "trend": {
+          "mae": 3.99281,
+          "wape": 0.190694,
+          "top10_share": 0.402156,
+          "covered": 0.956246,
+          "mean_width": 16.5556
+        },
+        "lightgbm": {
+          "mae": 4.23545,
+          "wape": 0.202283,
+          "top10_share": 0.404112,
+          "covered": 0.965442,
+          "mean_width": 15.7527
+        }
+      },
+      "2025-05": {
+        "fixed": {
+          "mae": 13.96076,
+          "wape": 0.596283,
+          "top10_share": 0.339379,
+          "covered": 0.897368,
+          "mean_width": 42.6958
+        },
+        "recent": {
+          "mae": 9.33169,
+          "wape": 0.398569,
+          "top10_share": 0.360634,
+          "covered": 0.918573,
+          "mean_width": 31.6137
+        },
+        "last_week": {
+          "mae": 5.68118,
+          "wape": 0.242651,
+          "top10_share": 0.37722,
+          "covered": 0.927274,
+          "mean_width": 20.78
+        },
+        "four_weeks": {
+          "mae": 5.02886,
+          "wape": 0.21479,
+          "top10_share": 0.380334,
+          "covered": 0.922438,
+          "mean_width": 16.4665
+        },
+        "trend": {
+          "mae": 4.62182,
+          "wape": 0.197404,
+          "top10_share": 0.380669,
+          "covered": 0.939263,
+          "mean_width": 17.7933
+        },
+        "lightgbm": {
+          "mae": 4.82883,
+          "wape": 0.206246,
+          "top10_share": 0.382292,
+          "covered": 0.948385,
+          "mean_width": 16.3621
+        }
+      },
+      "2025-06": {
+        "fixed": {
+          "mae": 13.28966,
+          "wape": 0.583382,
+          "top10_share": 0.332918,
+          "covered": 0.964449,
+          "mean_width": 50.0342
+        },
+        "recent": {
+          "mae": 8.85585,
+          "wape": 0.388749,
+          "top10_share": 0.357146,
+          "covered": 0.941084,
+          "mean_width": 33.8168
+        },
+        "last_week": {
+          "mae": 5.56167,
+          "wape": 0.244143,
+          "top10_share": 0.373749,
+          "covered": 0.941544,
+          "mean_width": 22.6469
+        },
+        "four_weeks": {
+          "mae": 4.40399,
+          "wape": 0.193324,
+          "top10_share": 0.377133,
+          "covered": 0.967471,
+          "mean_width": 21.6649
+        },
+        "trend": {
+          "mae": 4.31524,
+          "wape": 0.189428,
+          "top10_share": 0.377138,
+          "covered": 0.958028,
+          "mean_width": 19.6923
+        },
+        "lightgbm": {
+          "mae": 4.65863,
+          "wape": 0.204502,
+          "top10_share": 0.377982,
+          "covered": 0.967799,
+          "mean_width": 20.2558
+        }
+      },
+      "2025-07": {
+        "fixed": {
+          "mae": 12.32781,
+          "wape": 0.619845,
+          "top10_share": 0.340551,
+          "covered": 0.96225,
+          "mean_width": 46.5741
+        },
+        "recent": {
+          "mae": 7.74091,
+          "wape": 0.389215,
+          "top10_share": 0.360686,
+          "covered": 0.947198,
+          "mean_width": 30.1415
+        },
+        "last_week": {
+          "mae": 5.79074,
+          "wape": 0.29116,
+          "top10_share": 0.375644,
+          "covered": 0.944424,
+          "mean_width": 21.3576
+        },
+        "four_weeks": {
+          "mae": 4.87574,
+          "wape": 0.245153,
+          "top10_share": 0.380077,
+          "covered": 0.950734,
+          "mean_width": 17.0612
+        },
+        "trend": {
+          "mae": 4.22141,
+          "wape": 0.212253,
+          "top10_share": 0.379616,
+          "covered": 0.951918,
+          "mean_width": 16.9585
+        },
+        "lightgbm": {
+          "mae": 4.44262,
+          "wape": 0.223376,
+          "top10_share": 0.381129,
+          "covered": 0.966717,
+          "mean_width": 16.5867
+        }
+      },
+      "2025-08": {
+        "fixed": {
+          "mae": 10.78299,
+          "wape": 0.591612,
+          "top10_share": 0.335435,
+          "covered": 0.958529,
+          "mean_width": 40.1217
+        },
+        "recent": {
+          "mae": 7.07741,
+          "wape": 0.388304,
+          "top10_share": 0.354382,
+          "covered": 0.944412,
+          "mean_width": 26.9666
+        },
+        "last_week": {
+          "mae": 4.10282,
+          "wape": 0.225102,
+          "top10_share": 0.376937,
+          "covered": 0.966635,
+          "mean_width": 23.2035
+        },
+        "four_weeks": {
+          "mae": 3.77401,
+          "wape": 0.207062,
+          "top10_share": 0.378964,
+          "covered": 0.972535,
+          "mean_width": 18.8459
+        },
+        "trend": {
+          "mae": 3.71739,
+          "wape": 0.203955,
+          "top10_share": 0.378043,
+          "covered": 0.960153,
+          "mean_width": 16.892
+        },
+        "lightgbm": {
+          "mae": 3.69967,
+          "wape": 0.202983,
+          "top10_share": 0.378686,
+          "covered": 0.976872,
+          "mean_width": 15.7915
+        }
+      },
+      "2025-09": {
+        "fixed": {
+          "mae": 13.76993,
+          "wape": 0.614419,
+          "top10_share": 0.338086,
+          "covered": 0.911543,
+          "mean_width": 36.346
+        },
+        "recent": {
+          "mae": 9.00862,
+          "wape": 0.401968,
+          "top10_share": 0.360483,
+          "covered": 0.922748,
+          "mean_width": 28.0833
+        },
+        "last_week": {
+          "mae": 5.49712,
+          "wape": 0.245284,
+          "top10_share": 0.375179,
+          "covered": 0.921659,
+          "mean_width": 16.5426
+        },
+        "four_weeks": {
+          "mae": 5.35322,
+          "wape": 0.238863,
+          "top10_share": 0.378644,
+          "covered": 0.919872,
+          "mean_width": 14.3763
+        },
+        "trend": {
+          "mae": 4.47511,
+          "wape": 0.199681,
+          "top10_share": 0.38106,
+          "covered": 0.941697,
+          "mean_width": 16.1676
+        },
+        "lightgbm": {
+          "mae": 5.56709,
+          "wape": 0.248405,
+          "top10_share": 0.381714,
+          "covered": 0.92357,
+          "mean_width": 14.3529
+        }
+      },
+      "2025-10": {
+        "fixed": {
+          "mae": 13.70122,
+          "wape": 0.606604,
+          "top10_share": 0.344739,
+          "covered": 0.959414,
+          "mean_width": 51.5437
+        },
+        "recent": {
+          "mae": 9.08771,
+          "wape": 0.402347,
+          "top10_share": 0.372019,
+          "covered": 0.939201,
+          "mean_width": 31.9931
+        },
+        "last_week": {
+          "mae": 4.60042,
+          "wape": 0.203678,
+          "top10_share": 0.390607,
+          "covered": 0.96037,
+          "mean_width": 23.2176
+        },
+        "four_weeks": {
+          "mae": 3.85865,
+          "wape": 0.170837,
+          "top10_share": 0.39386,
+          "covered": 0.973655,
+          "mean_width": 23.0355
+        },
+        "trend": {
+          "mae": 4.06172,
+          "wape": 0.179827,
+          "top10_share": 0.393613,
+          "covered": 0.963216,
+          "mean_width": 18.7371
+        },
+        "lightgbm": {
+          "mae": 4.45352,
+          "wape": 0.197174,
+          "top10_share": 0.394608,
+          "covered": 0.981655,
+          "mean_width": 23.4525
+        }
+      },
+      "2025-11": {
+        "fixed": {
+          "mae": 13.12322,
+          "wape": 0.595629,
+          "top10_share": 0.348994,
+          "covered": 0.935476,
+          "mean_width": 45.5703
+        },
+        "recent": {
+          "mae": 8.74399,
+          "wape": 0.396867,
+          "top10_share": 0.370461,
+          "covered": 0.936327,
+          "mean_width": 32.0437
+        },
+        "last_week": {
+          "mae": 5.78656,
+          "wape": 0.262637,
+          "top10_share": 0.38046,
+          "covered": 0.922227,
+          "mean_width": 18.4633
+        },
+        "four_weeks": {
+          "mae": 4.96612,
+          "wape": 0.225399,
+          "top10_share": 0.385746,
+          "covered": 0.927444,
+          "mean_width": 14.9731
+        },
+        "trend": {
+          "mae": 4.40173,
+          "wape": 0.199783,
+          "top10_share": 0.387169,
+          "covered": 0.944545,
+          "mean_width": 16.7914
+        },
+        "lightgbm": {
+          "mae": 4.68607,
+          "wape": 0.212689,
+          "top10_share": 0.388514,
+          "covered": 0.951578,
+          "mean_width": 15.9599
+        }
+      },
+      "2025-12": {
+        "fixed": {
+          "mae": 13.57466,
+          "wape": 0.617845,
+          "top10_share": 0.337097,
+          "covered": 0.94343,
+          "mean_width": 44.8441
+        },
+        "recent": {
+          "mae": 8.80493,
+          "wape": 0.400753,
+          "top10_share": 0.358867,
+          "covered": 0.933682,
+          "mean_width": 31.3349
+        },
+        "last_week": {
+          "mae": 7.67848,
+          "wape": 0.349483,
+          "top10_share": 0.364286,
+          "covered": 0.91855,
+          "mean_width": 22.7736
+        },
+        "four_weeks": {
+          "mae": 6.56225,
+          "wape": 0.298678,
+          "top10_share": 0.371726,
+          "covered": 0.924755,
+          "mean_width": 18.8917
+        },
+        "trend": {
+          "mae": 4.8631,
+          "wape": 0.221342,
+          "top10_share": 0.373235,
+          "covered": 0.942635,
+          "mean_width": 18.1487
+        },
+        "lightgbm": {
+          "mae": 5.20484,
+          "wape": 0.236896,
+          "top10_share": 0.374416,
+          "covered": 0.952907,
+          "mean_width": 17.948
+        }
+      }
+    }
+  }
+}

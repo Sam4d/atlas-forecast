@@ -19,8 +19,7 @@ def checks(db, month, sha, accepted):
         count(*) FILTER (WHERE event_id IS DISTINCT FROM ? || ':' || cast(row_number AS VARCHAR)) AS invalid_identity,
         count(*) FILTER (WHERE zone_id IS NULL OR zone_id NOT BETWEEN 1 AND 263 OR fare_cents IS NULL) AS invalid_values,
         count(*) FILTER (WHERE pickup_utc IS NULL OR dropoff_utc IS NULL OR available_utc IS NULL
-          OR pickup_utc>dropoff_utc OR available_utc<pickup_utc
-          OR available_utc>pickup_utc+INTERVAL '1 hour') AS invalid_times,
+          OR pickup_utc>dropoff_utc OR available_utc<pickup_utc) AS invalid_times,
         count(*) FILTER (WHERE strftime(pickup_local,'%Y-%m')=?) AS in_month
         FROM events""",
         [sha, month],

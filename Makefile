@@ -84,8 +84,8 @@ workload:
 dev:
 	$(PY) -m pip install -r requirements-dev.txt
 lint:
-	.venv/bin/ruff check --isolated src tests integration airflow/dags benchmarks monitoring
-	.venv/bin/ruff format --isolated --check src tests integration airflow/dags benchmarks monitoring
+	.venv/bin/ruff check --isolated src tests integration scripts airflow/dags benchmarks monitoring
+	.venv/bin/ruff format --isolated --check src tests integration scripts airflow/dags benchmarks monitoring
 	.venv/bin/mypy --ignore-missing-imports src/atlas/config.py
 api-test:
 	$(PY) -m pytest -q integration
@@ -113,3 +113,26 @@ platform-demo: monitor-up
 	./atlas ingest
 	$(MAKE) audit lake iceberg warehouse forecast replay report
 	@set -a; . ./artifacts/local.env; $(PY) -m atlas.demonstration
+
+# Lightweight local board. The default source is public station availability.
+LIVE_PY = artifacts/live-env/bin/python
+.PHONY: now observe study
+artifacts/live-env/.ready: requirements-live.txt
+	python3 -m venv artifacts/live-env
+	$(LIVE_PY) -m pip install --disable-pip-version-check -r requirements-live.txt
+	touch $@
+now: artifacts/live-env/.ready
+	$(LIVE_PY) -m atlas.live --source $(or $(SOURCE),bike) --port $(or $(PORT),8765)
+observe: artifacts/live-env/.ready
+	$(LIVE_PY) -m atlas.live --source $(or $(SOURCE),bike) --once
+study: setup
+	$(PY) -m atlas.year
+
+.PHONY: proof check-results
+check-results:
+	python3 scripts/check_decisions.py
+proof: check-results artifacts/live-env/.ready
+	$(LIVE_PY) -m atlas.drill
+.PHONY: review
+review: artifacts/live-env/.ready
+	$(LIVE_PY) -m atlas.review --source $(or $(SOURCE),bike) --replay

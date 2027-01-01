@@ -60,9 +60,21 @@ class ForecastTest(unittest.TestCase):
                 features(data, origin, h), features(revised, origin, h)
             )
 
-    def test_delay_bound(self):
+    def test_delayed_more_than_a_week(self):
+        data = grid(
+            np.array([START]),
+            np.array([START + (WEEK + 1) * 900]),
+            np.array([1]),
+            WEEK + 2,
+            1,
+        )
+        self.assertEqual(data[0][0, 0], 1)
+        self.assertEqual(features(data, np.array([WEEK]), 1)[0, 8], 0)
+        self.assertEqual(data[1].sum(), 0)
+
+    def test_invalid_arrival(self):
         with self.assertRaises(ValueError):
-            grid(np.array([START]), np.array([START + 3601]), np.array([1]))
+            grid(np.array([START]), np.array([START - 1]), np.array([1]))
 
     def test_zero_denominator(self):
         self.assertIsNone(scores(np.zeros(4), np.ones(4))["wape"])

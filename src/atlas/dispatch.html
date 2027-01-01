@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas · Zone watch</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#102f3d;--soft:#526c78;--hair:#dbe3e3;--a:#007560}
+body{background:#f3f6f5;margin:0;color:var(--ink);font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#0e2c37;color:white}
+.wrap,main{max-width:1170px;margin:auto;padding:0 32px}
+header .wrap,.flex,footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header .wrap{min-height:70px;padding-block:15px}
+.brand{display:flex;gap:12px;align-items:center}.brand strong{letter-spacing:3px;font-size:20px}.brand span{border-left:1px solid #64828b;padding-left:16px;color:#d2e5e9}
+#health{font-size:13px;display:flex;gap:9px;align-items:center}#health:before{content:"";width:8px;height:8px;background:#60dfba;border-radius:100%}
+#health.warn:before{background:#ffc572}
+.intro{padding:29px 0 20px}h1{font-weight:680;letter-spacing:-1.4px;font-size:clamp(27px,4vw,39px);line-height:1.2;margin:7px 0}
+.eyebrow,th{color:var(--soft);letter-spacing:1.2px;font-size:11px;font-weight:700;text-transform:uppercase}
+.eyebrow{color:var(--a)}p{margin:7px 0;color:var(--soft)}
+a{color:var(--a);text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+#save{padding:9px 15px;border:1px solid #98bab2;border-radius:7px;font-size:13px}
+#alert{margin-bottom:18px;background:#fff0cd;color:#743e08;padding:13px;border-radius:7px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:18px;align-items:start}
+article{border:1px solid var(--hair);background:white;border-radius:13px;overflow:hidden}
+aside{display:grid;gap:14px}
+aside article,.head{padding:18px 21px}
+h2{font-size:17px;letter-spacing:-.3px;margin:0}
+.head{border-bottom:1px solid var(--hair)}
+#time{color:var(--a);font-weight:650}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #e7edee;padding:12px 7px;text-align:left}
+th{background:#f9fbfb;font-size:10px}
+td:first-child,th:first-child{width:8%;padding-left:21px;color:var(--soft)}
+td:nth-child(2){font-weight:600;width:35%}
+td:nth-child(3){width:30%}
+td:nth-last-child(-n+2),th:nth-last-child(-n+2){text-align:right}
+td:nth-child(4){font-weight:680}
+td:last-child,th:last-child{padding-right:21px}
+tbody tr:hover{background:#f3faf7}
+.bar{height:9px;border-radius:3px;background:#e9f1f0;position:relative}
+.bar i{height:100%;display:block;background:#99d8c9;border-radius:3px;position:absolute}
+.bar b{background:#006751;width:4px;position:absolute;top:-3px;height:15px;border-radius:3px}
+.caption{padding:15px 21px;font-size:13px;margin:0}
+.small,aside p,footer{font-size:13px;color:var(--soft)}
+dl{margin:12px 0 0}dt{float:left;clear:left;color:var(--soft)}dd{text-align:right;margin:8px 0;font-weight:600}dt,dd{font-size:13px}
+#model{font-weight:650;color:var(--a);font-size:15px;text-transform:capitalize}
+footer{padding:20px 0 36px}
+@media(max-width:830px){.layout{grid-template-columns:1fr}main,.wrap{padding:0 16px}.intro{gap:6px}aside{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}
+@media(max-width:570px){td:nth-child(3),th:nth-child(3){display:none}td:first-child,th:first-child{padding-left:12px}td:last-child,th:last-child{padding-right:12px}td:nth-child(2){width:auto}td,th{padding:11px 5px}td{font-size:13px}.head{gap:4px}header .wrap{gap:6px}.brand span{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 26 15 3l13 23h-7L15 15l-6 11Z" fill="#7fe2c1"/></svg><strong>ATLAS</strong><span>Zone watch</span></div><span id="health" class="warn" role="status">Connecting</span></div></header>
+<main>
+<div class="intro flex"><div><div class="eyebrow" id="label">New York · 15 minute forecast</div><h1>Where to look next</h1><p id="purpose">Waiting for the first observation.</p></div><a href="/v1/dispatch" download="atlas-window.json" id="save">Download data ↓</a></div>
+<div id="alert" role="alert" hidden></div>
+<div class="layout">
+<article>
+<div class="head flex"><h2>Top 10 zones</h2><span id="time"></span></div>
+<table><thead><tr><th>#</th><th>Zone</th><th>Estimate within range</th><th>Expected</th><th>Range</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="caption" id="caption"></p>
+</article>
+<aside>
+<article><h2>Feed health</h2><dl><dt>Last report</dt><dd id="age">—</dd><dt>Observed changes</dt><dd id="count">—</dd><dt>95% arrived within</dt><dd id="delay">—</dd></dl><p>Delay includes polling time. Based on up to 10,000 changes received in the last hour.</p></article>
+<article><h2>How it was estimated</h2><p id="model"></p><p id="detail"></p><dl><dt>Saved at</dt><dd id="issued">—</dd><dt>Prior weeks</dt><dd id="weeks">—</dd></dl></article>
+<article><h2>Last scored window</h2><p id="score">Waiting for the window to close.</p></article>
+</aside></div>
+<footer><span>New York local time · Updates every 10 seconds</span><span id="updated"></span></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), write=(id,value)=>el(id).textContent=value
+function time(s,seconds=false){
+  return new Date(1000*s).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit',second:seconds?'2-digit':undefined})
+}
+function render(d){
+ const bike=d.source==='bike',f=d.decision,score=d.score
+ write('health',d.stale?'Feed stale or missing':'Feed current')
+ el('health').className=d.stale?'warn':''
+ write('label',bike?'NYC · Citi Bike · station availability':'NYC · Operator feed · taxi pickups')
+ write('purpose',bike?'Expected decreases in available bikes. Rebalancing can also move bikes.':'Expected recorded pickups. Review demand alongside available drivers.')
+ write('updated','Checked at '+time(d.now,true))
+ write('age',d.age_s===null?'No report':d.age_s+'s ago')
+ write('count',d.events.toLocaleString())
+ write('delay',d.p95_delay_s===null?'—':d.p95_delay_s+'s')
+ write('score',!score?'Results appear three minutes after each 15-minute window ends.':!score.complete?'Data gaps prevented scoring at '+time(score.start)+'.':time(score.start)+' · The ten selected zones accounted for '+score.captured+' of '+score.total+(bike?' observed decreases. ':' pickups. ')+'Mean absolute error was '+score.mae+' per zone.'+(score.latest_total===score.total?'':' Revised total with late arrivals is '+score.latest_total+'.'))
+ el('rows').replaceChildren()
+ el('alert').hidden=!(d.stale||f?.stale)
+ write('alert',d.stale?'No fresh report. The saved forecast remains unchanged. Check the feed before acting.':'The feed was stale at issue time. This window uses a fallback.')
+ write('issued',f?time(f.issued,true):'—')
+ write('weeks',f?f.weeks:'—')
+ write('model',f?f.method:'Waiting for observations')
+ if(!f){
+   write('time','No active forecast')
+   write('detail',bike?'At least two fresh station reports are needed. This usually takes a few minutes.':'Deliver timestamped batches and heartbeats to the operator inbox.')
+   write('caption','No ranking is issued without usable observations or historical coverage.')
+   return
+ }
+ write('time',(f.start>d.now?'Next · ':'Current · ')+time(f.start)+' – '+time(f.end))
+ write('detail',f.method.includes('cold')?'With limited history, Atlas scales the recent rate to 15 minutes. Treat these early estimates with caution.':f.method.includes('trend')?'The seasonal average is adjusted for how busy the last hour was compared with previous weeks.':'The estimate averages past windows with enough observations.')
+ write('caption',f.range_method==='heuristic'?'The range is a rough guide until enough forecasts have been scored. It has no guaranteed coverage.':'Ranges use each zone’s past forecast errors. Coverage can change during disruptions.')
+ if(!d.rows.length)write("caption","No zone has a positive estimate for this window.")
+ const max=Math.max(1,...d.rows.map(r=>r.high))
+ d.rows.forEach((row,i)=>{
+   const tr=document.createElement('tr')
+   for(const text of [i+1,row.name,null,row.estimate.toFixed(1),row.low+'–'+row.high]){
+     const td=document.createElement('td')
+     if(text!==null)td.textContent=text
+     else{
+       const bar=document.createElement('div'),range=document.createElement('i'),dot=document.createElement('b')
+       bar.className='bar';range.style.left=100*row.low/max+'%';range.style.width=100*(row.high-row.low)/max+'%';dot.style.left=100*row.estimate/max+'%'
+       bar.append(range,dot);td.append(bar)
+     }
+     tr.append(td)
+   }
+   el('rows').append(tr)
+ })
+}
+async function refresh(){
+ try{const res=await fetch('/v1/dispatch',{cache:'no-store'});if(!res.ok)throw Error();render(await res.json())}
+ catch{el('alert').hidden=false;write('alert','Connection lost. Previously displayed values may be out of date.');write('health','Disconnected');el('health').className='warn'}
+ finally{setTimeout(refresh,10000)}
+}
+refresh()
+</script>
+</body>
+</html>
